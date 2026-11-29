@@ -11,9 +11,9 @@ const Footer1 = () => {
             <div className="cs_footer_top_content">
               <div className="wow fadeInLeft">Lets talk!</div>
               <Link href="/contact" className="cs_footer_top_img cs_radius_50 wow zoomIn">
-              <Image src="https://4.imimg.com/data4/VN/FN/MY-3117232/laid-natural-white-paper.jpg" alt="img" width={128} height={128}   />
+              <Image src="https://4.imimg.com/data4/VN/FN/MY-3117232/laid-natural-white-paper.jpg" alt="AT Tech Global - laid natural white paper" width={128} height={128}   />
                 <span className="cs_center">
-                  <Image src="/assets/img/icons/arrow_right_2.svg" alt="img" width={54} height={56}   />
+                  <Image src="/assets/img/icons/arrow_right_2.svg" alt="" width={54} height={56}   />
                 </span>
               </Link>
             </div>
@@ -97,10 +97,10 @@ const Footer1 = () => {
         </div>
       </div>
       <div className="cs_footer_shape_1 position-absolute">
-        <Image src="/assets/img/footer_shape_1.svg" alt="img" width={148} height={556}   />
+        <Image src="/assets/img/footer_shape_1.svg" alt="" width={148} height={556}   />
       </div>
       <div className="cs_footer_shape_2 position-absolute">
-        <Image src="/assets/img/footer_shape_1.svg" alt="img" width={148} height={556}   />
+        <Image src="/assets/img/footer_shape_1.svg" alt="" width={148} height={556}   />
       </div>
     </footer>
     );

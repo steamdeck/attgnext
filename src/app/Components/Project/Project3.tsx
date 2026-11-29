@@ -51,13 +51,13 @@ const Project3 = () => {
 
         </div>
         <div className="cs_case_shape_2 position-absolute">
-           <Image src="/assets/img/case_shape_2.svg" alt="img" width={455} height={1274}   />
+           <Image src="/assets/img/case_shape_2.svg" alt="" width={455} height={1274}   />
         </div>
         <div className="cs_case_shape_3 position-absolute">
-           <Image src="/assets/img/case_shape_3.svg" alt="img" width={250} height={392}   />
+           <Image src="/assets/img/case_shape_3.svg" alt="" width={250} height={392}   />
         </div>
         <div className="cs_case_shape_4 position-absolute">
-           <Image src="/assets/img/case_shape_4.svg" alt="img" width={503} height={1302}   />
+           <Image src="/assets/img/case_shape_4.svg" alt="" width={503} height={1302}   />
         </div>
       </div>
       <div className="cs_height_120 cs_height_lg_80"></div>

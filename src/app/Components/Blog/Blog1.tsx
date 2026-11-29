@@ -123,10 +123,10 @@ const Blog1 = () => {
           <div className="cs_section_heading_right wow fadeInRight">
             <div className="cs_slider_arrows cs_style_1">
               <div onClick={previous} className="cs_left_arrow cs_center cs_radius_50 slick-arrow">
-                <Image src="/assets/img/icons/arrow_right.svg" alt="img" width={23} height={23}   />
+                <Image src="/assets/img/icons/arrow_right.svg" alt="" width={23} height={23}   />
               </div>
               <div onClick={next} className="cs_right_arrow cs_center cs_radius_50 slick-arrow">
-                <Image src="/assets/img/icons/arrow_right.svg" alt="img" width={23} height={23}   />
+                <Image src="/assets/img/icons/arrow_right.svg" alt="" width={23} height={23}   />
               </div>
             </div>
           </div>

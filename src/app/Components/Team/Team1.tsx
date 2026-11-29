@@ -41,7 +41,7 @@ const Team1 = () => {
         </div>
         <div className="cs_team_shape_1 position-absolute"></div>
         <div className="cs_team_shape_2 position-absolute">
-          <Image src="/assets/img/team_shape_1.svg" alt="img" width={264} height={573} />
+          <Image src="/assets/img/team_shape_1.svg" alt="" width={264} height={573} />
         </div>
       </div>
       <div className="cs_height_120 cs_height_lg_80"></div>

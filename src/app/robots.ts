@@ -20,18 +20,26 @@ export default function robots(): MetadataRoute.Robots {
   }
   
   return {
-    rules: {
-      userAgent: '*',
-      allow: '/',
-      disallow: [
-        '/private/',
-        '/admin/',
-        '/api/',
-        '/_next/',
-        '/Components/',
-        '/assets/',
-      ],
-    },
+    rules: [
+      {
+        userAgent: '*',
+        allow: '/',
+        disallow: [
+          '/private/',
+          '/admin/',
+          '/api/',
+          '/_next/',
+          '/Components/',
+        ],
+      },
+      // AI search / answer-engine crawlers: explicitly allowed.
+      // Training-control bots (GPTBot/ClaudeBot/Google-Extended) are NOT
+      // blocked here; add a separate group only if you opt out of training.
+      {
+        userAgent: ['OAI-SearchBot', 'ChatGPT-User', 'PerplexityBot', 'Perplexity-User', 'Claude-SearchBot', 'Claude-User', 'Google-Extended'],
+        allow: '/',
+      },
+    ],
     sitemap: `${baseUrl}/sitemap.xml`,
   }
 }

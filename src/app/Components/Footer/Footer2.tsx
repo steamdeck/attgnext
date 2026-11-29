@@ -19,7 +19,7 @@ const Footer2 = () => {
           <div className="cs_footer_top">
             <div className="cs_footer_top_content_list">
               <div className="cs_brand wow zoomIn">
-                 <Image src="/assets/img/logo-3.png" alt="img" width={110} height={38}   />
+                 <Image src="/assets/img/logo-3.png" alt="AT Tech Global - logo 3" width={110} height={38}   />
               </div>
               <div className="cs_iconbox_wrapper">
                 <div className="cs_iconbox cs_style_4">
@@ -105,32 +105,32 @@ const Footer2 = () => {
                   <h2 className="cs_footer_widget_title cs_fs_18 cs_semibold cs_white_color cs_mb_27 position-relative">Instagram</h2>
                   <div className="cs_img_gallery">
                     <a href="https://www.instagram.com/" target="_blank" aria-label="Click to visit instagram" className="cs_instagram_thumb cs_center cs_radius_10">
-                    <Image src="/assets/img/instagram_img_1.jpg" alt="img" width={81} height={81}   />
+                    <Image src="/assets/img/instagram_img_1.jpg" alt="AT Tech Global - instagram img 1" width={81} height={81}   />
                     <span className="cs_instagram_icon cs_center cs_white_color position-absolute">
                     <i className="bi bi-instagram"></i></span>
                     </a>
                     <a href="https://www.instagram.com/" target="_blank" aria-label="Click to visit instagram" className="cs_instagram_thumb cs_center cs_radius_10">
-                    <Image src="/assets/img/instagram_img_2.jpg" alt="img" width={81} height={81}   />
+                    <Image src="/assets/img/instagram_img_2.jpg" alt="AT Tech Global - instagram img 2" width={81} height={81}   />
                     <span className="cs_instagram_icon cs_center cs_white_color position-absolute">
                     <i className="bi bi-instagram"></i></span>
                     </a>
                     <a href="https://www.instagram.com/" target="_blank" aria-label="Click to visit instagram" className="cs_instagram_thumb cs_center cs_radius_10">
-                    <Image src="/assets/img/instagram_img_3.jpg" alt="img" width={81} height={81}   />
+                    <Image src="/assets/img/instagram_img_3.jpg" alt="AT Tech Global - instagram img 3" width={81} height={81}   />
                     <span className="cs_instagram_icon cs_center cs_white_color position-absolute">
                     <i className="bi bi-instagram"></i></span>
                     </a>
                     <a href="https://www.instagram.com/" target="_blank" aria-label="Click to visit instagram" className="cs_instagram_thumb cs_center cs_radius_10">
-                    <Image src="/assets/img/instagram_img_4.jpg" alt="img" width={81} height={81}   />
+                    <Image src="/assets/img/instagram_img_4.jpg" alt="AT Tech Global - instagram img 4" width={81} height={81}   />
                     <span className="cs_instagram_icon cs_center cs_white_color position-absolute">
                     <i className="bi bi-instagram"></i></span>
                     </a>
                     <a href="https://www.instagram.com/" target="_blank" aria-label="Click to visit instagram" className="cs_instagram_thumb cs_center cs_radius_10">
-                      <Image src="/assets/img/instagram_img_5.jpg" alt="img" width={81} height={81}   />
+                      <Image src="/assets/img/instagram_img_5.jpg" alt="AT Tech Global - instagram img 5" width={81} height={81}   />
                     <span className="cs_instagram_icon cs_center cs_white_color position-absolute">
                     <i className="bi bi-instagram"></i></span>
                     </a>
                     <a href="https://www.instagram.com/" target="_blank" aria-label="Click to visit instagram" className="cs_instagram_thumb cs_center cs_radius_10">
-                      <Image src="/assets/img/instagram_img_6.jpg" alt="img" width={81} height={81}   />
+                      <Image src="/assets/img/instagram_img_6.jpg" alt="AT Tech Global - instagram img 6" width={81} height={81}   />
                     <span className="cs_instagram_icon cs_center cs_white_color position-absolute">
                     <i className="bi bi-instagram"></i></span>
                     </a>

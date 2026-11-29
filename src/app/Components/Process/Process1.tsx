@@ -25,7 +25,7 @@ const Process1 = () => {
               <span className="cs_fs-18 cs_bold cs_heading_color">01</span>
               <span className="cs_fs_14 cs_medium">Step</span>
               </span>
-              <Image src="/assets/img/step_index_1.svg" alt="img" width={72} height={25}   />
+              <Image src="/assets/img/step_index_1.svg" alt="AT Tech Global - step index 1" width={72} height={25}   />
               </span>
               <div className="cs_stepbox_inner cs_center cs_fs_22 cs_medium cs_heading_color cs_radius_10 text-center">Discovery& Research</div>
             </div>
@@ -35,7 +35,7 @@ const Process1 = () => {
               <span className="cs_fs-18 cs_bold cs_heading_color">02</span>
               <span className="cs_fs_14 cs_medium">Step</span>
               </span>
-              <Image src="/assets/img/step_index_2.svg" alt="img" width={72} height={25}   />
+              <Image src="/assets/img/step_index_2.svg" alt="AT Tech Global - step index 2" width={72} height={25}   />
               </span>
               <div className="cs_stepbox_inner cs_center cs_fs_22 cs_medium cs_heading_color cs_radius_10 text-center">Strategy Development</div>
             </div>
@@ -45,7 +45,7 @@ const Process1 = () => {
               <span className="cs_fs-18 cs_bold cs_heading_color">03</span>
               <span className="cs_fs_14 cs_medium">Step</span>
               </span>
-              <Image src="/assets/img/step_index_3.svg" alt="img" width={72} height={25}   />
+              <Image src="/assets/img/step_index_3.svg" alt="AT Tech Global - step index 3" width={72} height={25}   />
               </span>
               <div className="cs_stepbox_inner cs_center cs_fs_22 cs_medium cs_heading_color cs_radius_10 text-center">Design & Development</div>
             </div>
@@ -55,12 +55,12 @@ const Process1 = () => {
               <span className="cs_fs-18 cs_bold cs_heading_color">04</span>
               <span className="cs_fs_14 cs_medium">Step</span>
               </span>
-              <Image src="/assets/img/step_index_4.svg" alt="img" width={72} height={25}   />
+              <Image src="/assets/img/step_index_4.svg" alt="AT Tech Global - step index 4" width={72} height={25}   />
               </span>
               <div className="cs_stepbox_inner cs_center cs_fs_22 cs_medium cs_heading_color cs_radius_10 text-center">Launch & QA</div>
             </div>
             <div className="cs_process_shape_1 position-absolute">
-              <Image src="/assets/img/process_shape_1.svg" alt="img" width={959} height={208}   />
+              <Image src="/assets/img/process_shape_1.svg" alt="" width={959} height={208}   />
             </div>
             <div className="cs_process_shape_2 position-absolute"></div>
             <div className="cs_process_shape_3 position-absolute"></div>

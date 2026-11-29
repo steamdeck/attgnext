@@ -56,14 +56,14 @@ const Brand3 = () => {
             <div className="col-xl-6 wow fadeInLeft">
               <div className="cs_about_thumbnail_wrapper cs_full_screen_left position-relative" data-background="/assets/img/about_bg.png">
                 <div className="cs_about_thumbnail">
-                  <Image src="/assets/img/about_img_4.png" alt="img" width={738} height={669}   />
+                  <Image src="/assets/img/about_img_4.png" alt="AT Tech Global - about img 4" width={738} height={669}   />
                 </div>
                 <div className="cs_userbox cs_white_bg cs_radius_10 position-absolute">
                   <h3 className="cs_fs_36 cs_mb_2">10k+</h3>
                   <p className="cs_fs_24 cs_medium mb-0">Active User</p>
                 </div>
                 <div className="cs_sales_report position-absolute">
-                  <Image src="/assets/img/sales_report.png" alt="img" width={198} height={167}   />
+                  <Image src="/assets/img/sales_report.png" alt="AT Tech Global - sales report" width={198} height={167}   />
                 </div>
               </div>
             </div>
@@ -80,7 +80,7 @@ const Brand3 = () => {
                   <div className="cs_features_wrapper">
                     <div className="cs_iconbox cs_style_1">
                       <span className="cs_iconbox_icon cs_center cs_blue_bg cs_radius_50">
-                        <Image src="/assets/img/icons/react.svg" alt="img" width={24} height={24}   />
+                        <Image src="/assets/img/icons/react.svg" alt="AT Tech Global - react" width={24} height={24}   />
                       </span>
                       <div className="cs_iconbox_info">
                         <h3 className="cs_fs_16 cs_semibold cs_mb_4">Successful marketing campaigns</h3>
@@ -88,7 +88,7 @@ const Brand3 = () => {
                     </div>
                     <div className="cs_iconbox cs_style_1">
                       <span className="cs_iconbox_icon cs_center cs_blue_bg cs_radius_50">
-                        <Image src="/assets/img/icons/technology.svg" alt="img" width={24} height={24}   />
+                        <Image src="/assets/img/icons/technology.svg" alt="AT Tech Global - technology" width={24} height={24}   />
                       </span>
                       <div className="cs_iconbox_info">
                         <h3 className="cs_fs_16 cs_semibold cs_mb_4">Average increase in website traffic</h3>
@@ -96,14 +96,14 @@ const Brand3 = () => {
                     </div>
                   </div>
                   <div className="cs_quote_text">
-                    <Image src="/assets/img/icons/quote_3.svg" alt="img" width={25} height={18}   />
+                    <Image src="/assets/img/icons/quote_3.svg" alt="AT Tech Global - quote 3" width={25} height={18}   />
                     <blockquote>let’s get in touch and have discussion the solution we offer </blockquote>
                   </div>
                   <div className="cs_btn_group">
                     <Link href="/about" aria-label="Click to visit about us page" className="cs_btn cs_style_1 cs_fs_14 cs_bold text-uppercase wow fadeInLeft"><span>MORE ABOUT US</span></Link>
                     <div className="cs_avatar cs_style_1 wow fadeInRight">
                       <div className="cs_avatar_icon cs_radius_50">
-                        <Image src="/assets/img/avatar_6.jpg" alt="img" width={60} height={58}   />
+                        <Image src="/assets/img/avatar_6.jpg" alt="AT Tech Global - avatar 6" width={60} height={58}   />
                       </div>
                       <div className="cs_avatar_info">
                         <h3 className="cs_fs_20 cs_medium mb-0">Ronald Richards</h3>
@@ -120,7 +120,7 @@ const Brand3 = () => {
           <div className="cs_about_shape_2 position-absolute">
           </div>
           <div className="cs_about_shape_3 position-absolute">
-            <Image src="/assets/img/user_desk.png" alt="img" width={210} height={214}   />
+            <Image src="/assets/img/user_desk.png" alt="AT Tech Global - user desk" width={210} height={214}   />
           </div>
         </div>
       </section>

@@ -19,7 +19,6 @@ import ModernWhyChooseUs from '../../Components/About/ModernWhyChooseUs';
 import ModernTimeline from '../../Components/About/ModernTimeline';
 import ModernTeam from '../../Components/About/ModernTeam';
 import ModernCTA from '../../Components/About/ModernCTA';
-import SEOHead from '../../Components/Common/SEOHead';
 import AboutClientComponents from '../../Components/About/AboutClientComponents';
 
 // Structured Data for SEO
@@ -98,8 +97,7 @@ const structuredData = {
 const AboutPage = () => {
   return (
     <>
-      <SEOHead route="/about" />
-      {/* Structured Data */}
+{/* Structured Data */}
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}

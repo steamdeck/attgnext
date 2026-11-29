@@ -51,7 +51,7 @@ const ProjectDetails = () => {
     <div className="container">
       <div className="cs_casestudy_setails">
         <div className="cs_casestudy_thumbnail cs_radius_20 position-relative">
-          <Image src="/assets/img/casestudy_1.jpg" alt="img" width={1146} height={596}   />
+          <Image src="/assets/img/casestudy_1.jpg" alt="AT Tech Global - casestudy 1" width={1146} height={596}   />
           <div className="cs_project_infobox cs_white_bg cs_radius_20 wow fadeInLeft">
             <h3 className="cs_fs_24 cs_semibold cs_mb_30">Project Information</h3>
             <ul className="cs_project_info_list cs_mp_0">

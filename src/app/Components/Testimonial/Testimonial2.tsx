@@ -73,12 +73,12 @@ const Testimonial2 = () => {
             <div className="row">
               <div className="col-lg-4">
                 <div className="cs_testimonial_thumbnail cs_center position-relative wow fadeInLeft">
-                  <Image src="/assets/img/testimonial_img.png" alt="img" width={355} height={612}   />
+                  <Image src="/assets/img/testimonial_img.png" alt="AT Tech Global - testimonial img" width={355} height={612}   />
                   <div className="cs_testimonial_shape_2 position-absolute">
-                    <Image src="/assets/img/leaves_shape.svg" alt="img" width={120} height={90}   />
+                    <Image src="/assets/img/leaves_shape.svg" alt="" width={120} height={90}   />
                   </div>
                   <div className="cs_testimonial_shape_3 position-absolute">
-                    <Image src="/assets/img/message_shape.svg" alt="img" width={116} height={89}   />
+                    <Image src="/assets/img/message_shape.svg" alt="" width={116} height={89}   />
                   </div>
                 </div>
               </div>
@@ -110,23 +110,23 @@ const Testimonial2 = () => {
                   </div>
                   <div className="cs_slider_arrows cs_style_1 cs_type_1">
                     <div onClick={previous} className="cs_left_arrow cs_center cs_radius_50 slick-arrow">
-                      <Image src="/assets/img/icons/arrow_right.svg" alt="img" width={23} height={23}   />
+                      <Image src="/assets/img/icons/arrow_right.svg" alt="" width={23} height={23}   />
                     </div>
                     <div onClick={next} className="cs_right_arrow cs_center cs_radius_50 slick-arrow">
-                      <Image src="/assets/img/icons/arrow_right.svg" alt="img" width={23} height={23}   />
+                      <Image src="/assets/img/icons/arrow_right.svg" alt="" width={23} height={23}   />
                     </div>
                   </div>
                 </div>
                 <div className="cs_height_70 cs_height_lg_50"></div>
                 <div className="cs_client_reviews_info position-relative text-center">
                   <a href="#">Read More Reviews</a>
-                  <Image src="/assets/img/arrow_shape.svg" alt="img" width={135} height={24} className="cs_reviews_arrow position-absolute"   />
+                  <Image src="/assets/img/arrow_shape.svg" alt="" width={135} height={24} className="cs_reviews_arrow position-absolute"   />
                   <div className="cs_review_summery">
                     <div className="cs_client_info_header mb-0">
-                      <Image src="/assets/img/icons/star.svg" alt="img" width={18} height={18}   />
+                      <Image src="/assets/img/icons/star.svg" alt="AT Tech Global - star" width={18} height={18}   />
                       <span className="cs_fs_18 cs_bold cs_heading_color">Trustpilot</span>
                     </div>
-                    <Image src="/assets/img/stars.svg" alt="img" width={106} height={21}   />
+                    <Image src="/assets/img/stars.svg" alt="AT Tech Global - stars" width={106} height={21}   />
                     <p className="mb-0">1k Reviews</p>
                   </div>
                 </div>
@@ -136,7 +136,7 @@ const Testimonial2 = () => {
           </div>
         </div>
         <div className="cs_testimonial_shape_4 position-absolute">
-          <Image src="/assets/img/spiral_1.svg" alt="img" width={63} height={132}   />
+          <Image src="/assets/img/spiral_1.svg" alt="AT Tech Global - spiral 1" width={63} height={132}   />
         </div>
       </section>
     );

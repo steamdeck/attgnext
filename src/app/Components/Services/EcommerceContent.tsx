@@ -3,6 +3,7 @@ import React from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 import FaqAccordion from '../Faq/FaqAccordion';
+import RelatedServices from './RelatedServices';
 
 const EcommerceContent = () => {
   const faqItems = [
@@ -418,6 +419,12 @@ const EcommerceContent = () => {
         </div>
         <div className="cs_height_120 cs_height_lg_80"></div>
       </section>
+      <RelatedServices links={[
+        { href: '/service/web-development', title: 'Web Development', desc: 'Custom storefronts and landing pages.' },
+        { href: '/service/seo', title: 'SEO Services', desc: 'Rank your products on Google & Shopping.' },
+        { href: '/service/ppc', title: 'PPC Advertising', desc: 'Drive instant sales with Google & Meta ads.' },
+      ]} />
+
     </div>
   );
 };

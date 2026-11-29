@@ -89,7 +89,7 @@ const About4 = () => {
                                     unoptimized={true}
                                 />
                                 <div className="cs_about_shape_3 position-absolute">
-                                    <Image src="/assets/img/about_shape_1.svg" alt="img" width={99} height={86}   />
+                                    <Image src="/assets/img/about_shape_1.svg" alt="" width={99} height={86}   />
                                 </div>
                             </div>
                         </div>

@@ -3,6 +3,7 @@ import React from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 import FaqAccordion from '../Faq/FaqAccordion';
+import RelatedServices from './RelatedServices';
 
 const DigitalMarketingContent = () => {
   const faqItems = [
@@ -420,6 +421,12 @@ const DigitalMarketingContent = () => {
         </div>
         <div className="cs_height_120 cs_height_lg_80"></div>
       </section>
+      <RelatedServices links={[
+        { href: '/service/seo', title: 'SEO Services', desc: 'Own page one for your money keywords.' },
+        { href: '/service/ppc', title: 'PPC Advertising', desc: 'Instant leads while SEO compounds.' },
+        { href: '/service/smm', title: 'Social Media Marketing', desc: 'Build an audience that buys.' },
+      ]} />
+
     </div>
   );
 };

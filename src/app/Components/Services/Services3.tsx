@@ -27,7 +27,7 @@ const Services3 = () => {
                 <p className="cs_mb_41 wow fadeInUp" data-wow-delay="200ms">There are many variations of passages of  available, but the majority have suffered alteration in some form,</p>
                 <Link href="/service" aria-label="Click to view all services" className="cs_view_service_btn cs_fs_14 cs_bold cs_accent_color position-relative">
                 <span className="cs_btn_shape position-absolute">
-                  <Image src="/assets/img/btn_shape.svg" alt="img" width={140} height={76}   />
+                  <Image src="/assets/img/btn_shape.svg" alt="" width={140} height={76}   />
                 </span>
                 <span>ALL SERVICES</span>
                 </Link>
@@ -40,7 +40,7 @@ const Services3 = () => {
                   <li key={i}>
                     <Link href="/service/service-details" aria-label="Click to view service details">
                     <span>{item.title}</span>
-                    <Image src="/assets/img/icons/arrow_right.svg" alt="img" width={23} height={23}   />
+                    <Image src="/assets/img/icons/arrow_right.svg" alt="" width={23} height={23}   />
                     </Link>
                   </li>
                   ))}

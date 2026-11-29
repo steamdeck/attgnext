@@ -156,16 +156,16 @@ const Pricing1 = () => {
                 </div>
                 </div>
                 <div className="cs_pricing_shape_1 position-absolute">
-                    <Image src="/assets/img/about_shape_3.svg" alt="img" width={98} height={98}   />
+                    <Image src="/assets/img/about_shape_3.svg" alt="" width={98} height={98}   />
                 </div>
                 <div className="cs_pricing_shape_2 position-absolute">
-                    <Image src="/assets/img/pricing_shape_1.svg" alt="img" width={35} height={37}   />
+                    <Image src="/assets/img/pricing_shape_1.svg" alt="" width={35} height={37}   />
                 </div>
                 <div className="cs_pricing_shape_3 position-absolute">
-                    <Image src="/assets/img/pricing_shape_2.svg" alt="img" width={37} height={37}   />
+                    <Image src="/assets/img/pricing_shape_2.svg" alt="" width={37} height={37}   />
                 </div>
                 <div className="cs_pricing_shape_4 position-absolute">
-                    <Image src="/assets/img/pricing_shape_3.svg" alt="img" width={158} height={157}   />
+                    <Image src="/assets/img/pricing_shape_3.svg" alt="" width={158} height={157}   />
                 </div>
             </div>
             <div className="cs_height_120 cs_height_lg_80"></div>

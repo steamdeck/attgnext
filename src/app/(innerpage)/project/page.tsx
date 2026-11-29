@@ -17,7 +17,6 @@ export async function generateMetadata(): Promise<Metadata> {
 import React from 'react';
 import Image from 'next/image';
 import BreadCumb from '../../Components/Common/BreadCumb';
-import SEOHead from '../../Components/Common/SEOHead';
 import ClientProjectLogos from '../../Components/Project/ClientProjectLogos';
 
 const page = () => {
@@ -33,8 +32,7 @@ const page = () => {
 
   return (
     <>
-      <SEOHead route="/project" />
-      <div>
+<div>
             <BreadCumb
                 bgimg="https://placeholdr.ai/e8c47297-dfab-468c-b9db-e8189acd8d35/1024/412"
                 Title="Project"

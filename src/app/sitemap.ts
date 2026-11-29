@@ -108,6 +108,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       // records such as `services.json` out of the sitemap.
       if (pageRoutes.size > 0 && !pageRoutes.has(route)) continue
 
+      // Never publish noindex routes (thin templates like /blog/blog-details).
+      if (record.robots_index === false) continue
+
       const isBlogPost = route.startsWith('/blog/')
       const depth = route.split('/').length
 

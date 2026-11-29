@@ -30,11 +30,11 @@ const Video1 = () => {
             <span className="cs_player_btn_icon cs_center cs_accent_bg cs_white_color"><span></span></span>
             </a>
             <div className="cs_video_shape_1 position-absolute">
-              <Image src="/assets/img/glob_1.svg" alt="img" width={142} height={143}   />
+              <Image src="/assets/img/glob_1.svg" alt="AT Tech Global - glob 1" width={142} height={143}   />
             </div>
           </div>
           <div className="cs_video_shape_2 cs_radius_50 position-absolute">
-            <Image src="/assets/img/human_rocket.png" alt="img" width={170} height={174}   />
+            <Image src="/assets/img/human_rocket.png" alt="AT Tech Global - human rocket" width={170} height={174}   />
           </div>
         </div>
         <div className="cs_height_120 cs_height_lg_80"></div>

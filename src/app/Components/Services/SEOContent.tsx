@@ -444,7 +444,7 @@ const SEOContent = () => {
                     Get immediate results while SEO builds long-term rankings. PPC complements SEO perfectly.
                   </p>
                   <Link href="/service/ppc" className="cs_card_btn cs_center cs_radius_50">
-                    <Image src="/assets/img/icons/arrow_right.svg" alt="img" width={23} height={23} />
+                    <Image src="/assets/img/icons/arrow_right.svg" alt="" width={23} height={23} />
                   </Link>
                 </div>
               </div>
@@ -462,7 +462,7 @@ const SEOContent = () => {
                     Boost your brand visibility and drive traffic through strategic social media campaigns.
                   </p>
                   <Link href="/service/smm" className="cs_card_btn cs_center cs_radius_50">
-                    <Image src="/assets/img/icons/arrow_right.svg" alt="img" width={23} height={23} />
+                    <Image src="/assets/img/icons/arrow_right.svg" alt="" width={23} height={23} />
                   </Link>
                 </div>
               </div>
@@ -480,7 +480,7 @@ const SEOContent = () => {
                     Ensure your website is technically sound and optimized for both users and search engines.
                   </p>
                   <Link href="/service/web-development" className="cs_card_btn cs_center cs_radius_50">
-                    <Image src="/assets/img/icons/arrow_right.svg" alt="img" width={23} height={23} />
+                    <Image src="/assets/img/icons/arrow_right.svg" alt="" width={23} height={23} />
                   </Link>
                 </div>
               </div>

@@ -8,13 +8,13 @@
   "keywords": "website security audit, web application security testing, owasp top 10 audit, vulnerability assessment, dependency cve scanning, security headers review, malware and backdoor scan",
   "og_title": "Website Security Audits & Testing | AT Tech Global",
   "og_description": "A manual and automated security review that ends in a ranked, fixable list rather than a raw scanner dump.",
-  "og_image": "/assets/img/page_header.jpg",
+  "og_image": "https://www.attechglobal.com/assets/img/og-image.jpg",
   "canonical_url": "https://www.attechglobal.com/security-audits",
   "robots_index": true,
   "robots_follow": true,
   "twitter_title": "Website Security Audits & Testing | AT Tech Global",
   "twitter_description": "A manual and automated security review that ends in a ranked, fixable list rather than a raw scanner dump.",
-  "twitter_image": "/assets/img/page_header.jpg",
+  "twitter_image": "https://www.attechglobal.com/assets/img/og-image.jpg",
   "created_at": "2026-09-13T10:28:39.495Z",
   "updated_at": "2026-09-13T10:28:39.495Z"
 }

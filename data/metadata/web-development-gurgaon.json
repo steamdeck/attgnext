@@ -8,13 +8,13 @@
   "keywords": "web, development, gurgaon, at tech global",
   "og_title": "Web Development Gurgaon | AT Tech Global",
   "og_description": "Expert Web Development Gurgaon services by AT Tech Global.",
-  "og_image": "/assets/img/og-image.jpg",
-  "canonical_url": "https://attechglobal.com/web-development-gurgaon",
+  "og_image": "https://www.attechglobal.com/assets/img/og-image.jpg",
+  "canonical_url": "https://www.attechglobal.com/web-development-gurgaon",
   "robots_index": true,
   "robots_follow": true,
   "twitter_title": "Web Development Gurgaon | AT Tech Global",
   "twitter_description": "Expert Web Development Gurgaon services.",
-  "twitter_image": "/assets/img/og-image.jpg",
+  "twitter_image": "https://www.attechglobal.com/assets/img/og-image.jpg",
   "created_at": "2026-04-16T19:01:22.090Z",
   "updated_at": "2026-04-16T19:01:22.090Z"
 }

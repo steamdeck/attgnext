@@ -86,8 +86,22 @@ export async function getAllMetadata(
     for (const file of files) {
       if (file.endsWith('.json')) {
         const filePath = path.join(METADATA_DIR, file)
-        const content = await fs.readFile(filePath, 'utf8')
-        allMetadata.push(JSON.parse(content))
+        try {
+          const content = await fs.readFile(filePath, 'utf8')
+          const parsed = JSON.parse(content)
+          // Skip legacy aggregate files (arrays) — per-route records are dicts.
+          if (Array.isArray(parsed)) {
+            console.warn(`Skipping aggregate metadata file: ${file}`)
+            continue
+          }
+          if (!parsed.route) {
+            console.warn(`Skipping metadata file without route: ${file}`)
+            continue
+          }
+          allMetadata.push(parsed)
+        } catch (err) {
+          console.warn(`Skipping unreadable metadata file ${file}:`, (err as Error).message)
+        }
       }
     }
 

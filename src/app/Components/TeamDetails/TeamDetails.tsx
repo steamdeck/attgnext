@@ -11,7 +11,7 @@ const TeamDetails = () => {
           <div className="row align-items-center">
             <div className="col-md-5 wow fadeInLeft">
               <div className="cs_team_thumbnail cs_radius_15">
-                <Image src="/assets/img/team_8.jpg" alt="img" width={390} height={491}   />
+                <Image src="/assets/img/team_8.jpg" alt="AT Tech Global - team 8" width={390} height={491}   />
               </div>
             </div>
             <div className="col-md-7">

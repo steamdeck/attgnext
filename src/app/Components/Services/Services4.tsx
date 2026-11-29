@@ -31,11 +31,11 @@ const Services4 = () => {
                 <h3 className="cs_card_title cs_fs_22 cs_semibold cs_mb_10"><Link href={item.link || "/service"} aria-label="Click to view service">{item.title}</Link></h3>
                 <p className="cs_card_subtitle cs_mb_22">{item.content}</p>
                 <Link href={item.link || "/service"} aria-label="Click to view service" className="cs_card_btn cs_center cs_radius_50">
-                <Image src="/assets/img/icons/arrow_right.svg" alt="img" width={23} height={23}   />
+                <Image src="/assets/img/icons/arrow_right.svg" alt="" width={23} height={23}   />
                 </Link>
               </div>
               <div className="cs_card_shape position-absolute start-0 top-0 z-0">
-                <Image src="/assets/img/service_card_shape.svg" alt="img" width={264} height={286}   />
+                <Image src="/assets/img/service_card_shape.svg" alt="" width={264} height={286}   />
               </div>
               <div className="cs_card_shape_2 position-absolute z-0"></div>
             </div>

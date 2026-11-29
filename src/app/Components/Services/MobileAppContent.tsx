@@ -3,6 +3,7 @@ import React from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 import FaqAccordion from '../Faq/FaqAccordion';
+import RelatedServices from './RelatedServices';
 
 const MobileAppContent = () => {
   const faqItems = [
@@ -497,6 +498,12 @@ const MobileAppContent = () => {
         </div>
         <div className="cs_height_120 cs_height_lg_80"></div>
       </section>
+      <RelatedServices links={[
+        { href: '/service/web-development', title: 'Web Development', desc: 'Pair your app with a fast marketing website.' },
+        { href: '/service/ecommerce', title: 'eCommerce Development', desc: 'Add mobile storefronts that convert.' },
+        { href: '/service/ai-automation', title: 'AI Automation', desc: 'Add chatbots and AI calling to your app.' },
+      ]} />
+
     </div>
   );
 };

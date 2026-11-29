@@ -8,13 +8,13 @@
   "keywords": "custom cms development, headless cms development, api first cms, nextjs headless cms, bespoke content management system, multi channel publishing",
   "og_title": "Custom & Headless CMS Development | AT Tech Global",
   "og_description": "When WordPress and Drupal stop fitting: API-first content platforms that publish to every channel from one governed source.",
-  "og_image": "/assets/img/page_header.jpg",
+  "og_image": "https://www.attechglobal.com/assets/img/og-image.jpg",
   "canonical_url": "https://www.attechglobal.com/custom-cms-development",
   "robots_index": true,
   "robots_follow": true,
   "twitter_title": "Custom & Headless CMS Development | AT Tech Global",
   "twitter_description": "When WordPress and Drupal stop fitting: API-first content platforms that publish to every channel from one governed source.",
-  "twitter_image": "/assets/img/page_header.jpg",
+  "twitter_image": "https://www.attechglobal.com/assets/img/og-image.jpg",
   "created_at": "2026-09-13T10:28:39.495Z",
   "updated_at": "2026-09-13T10:28:39.495Z"
 }

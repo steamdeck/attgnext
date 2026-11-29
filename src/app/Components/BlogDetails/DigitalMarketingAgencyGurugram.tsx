@@ -46,7 +46,7 @@ const DigitalMarketingAgencyGurugram = () => {
                     </div>
                     <div className="cs_recent_post">
                       <Link className="cs_recent_post_thumb cs_radius_10" href="/blog/blog-details" aria-label="Click to read post">
-                      <Image src="/assets/img/latest_post_2.jpg" alt="img" width={80} height={80}   />
+                      <Image src="/assets/img/latest_post_2.jpg" alt="AT Tech Global - latest post 2" width={80} height={80}   />
                       </Link>
                       <div className="cs_recent_post_right">
                         <div className="cs_post_meta cs_fs_14 cs_blue_color cs_mb_9">
@@ -59,7 +59,7 @@ const DigitalMarketingAgencyGurugram = () => {
                     </div>
                     <div className="cs_recent_post">
                       <Link className="cs_recent_post_thumb cs_radius_10" href="/blog/blog-details" aria-label="Click to read post">
-                     <Image src="/assets/img/latest_post_3.jpg" alt="img" width={80} height={80}   />
+                     <Image src="/assets/img/latest_post_3.jpg" alt="AT Tech Global - latest post 3" width={80} height={80}   />
                       </Link>
                       <div className="cs_recent_post_right">
                         <div className="cs_post_meta cs_fs_14 cs_blue_color cs_mb_9">

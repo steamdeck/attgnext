@@ -78,7 +78,7 @@ const Blog4 = () => {
 
         </div>
         <div className="cs_blog_shape_1 position-absolute">
-          <Image src="/assets/img/blog_shape_1.svg" alt="img" width={342} height={688}   />
+          <Image src="/assets/img/blog_shape_1.svg" alt="" width={342} height={688}   />
         </div>
       </div>
       <div className="cs_height_120 cs_height_lg_80"></div>

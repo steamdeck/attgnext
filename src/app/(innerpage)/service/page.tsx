@@ -20,13 +20,11 @@ export async function generateMetadata(): Promise<Metadata> {
   };
 }
 
-import SEOHead from '../../Components/Common/SEOHead';
 
 const page = () => {
   return (
     <>
-      <SEOHead route="/service" />
-      <div>
+<div>
             <BreadCumb
                 bgimg="https://placeholders.io/600/400/information%20stcchnology%20services?style=photographic&seed=42"
                 Title="Services"

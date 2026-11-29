@@ -37,7 +37,7 @@ const Services1 = () => {
                 </h3>
                 <p className="cs_service_subtitle cs_medium cs_white_color_2 mb-0">{item.content}</p>
                 <Link href="/service" aria-label="Click to view all services" className="cs_service_btn cs_center cs_radius_50">
-                <Image src="/assets/img/icons/arrow_right.svg" alt="img" width={23} height={23}   />
+                <Image src="/assets/img/icons/arrow_right.svg" alt="" width={23} height={23}   />
                 </Link>
               </div>
               <div className="cs_service_item_bg position-absolute">

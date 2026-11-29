@@ -3,6 +3,7 @@ import React from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 import FaqAccordion from '../Faq/FaqAccordion';
+import RelatedServices from './RelatedServices';
 
 const LMSContent = () => {
   const faqItems = [
@@ -411,6 +412,12 @@ const LMSContent = () => {
         </div>
         <div className="cs_height_120 cs_height_lg_80"></div>
       </section>
+      <RelatedServices links={[
+        { href: '/service/web-development', title: 'Web Development', desc: 'Course portals and marketing sites.' },
+        { href: '/service/mobile-application', title: 'Mobile App Development', desc: 'Learning apps for iOS & Android.' },
+        { href: '/service/digital-marketing', title: 'Digital Marketing', desc: 'Fill your courses with enrolled students.' },
+      ]} />
+
     </div>
   );
 };

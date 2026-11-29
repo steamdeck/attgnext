@@ -3,6 +3,7 @@ import React from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 import FaqAccordion from '../Faq/FaqAccordion';
+import RelatedServices from './RelatedServices';
 
 const EmailMarketingContent = () => {
   const faqItems = [
@@ -410,6 +411,12 @@ const EmailMarketingContent = () => {
         </div>
         <div className="cs_height_120 cs_height_lg_80"></div>
       </section>
+      <RelatedServices links={[
+        { href: '/service/whatsapp-marketing', title: 'WhatsApp Marketing', desc: 'Meet Indian customers where they reply.' },
+        { href: '/service/smm', title: 'Social Media Marketing', desc: 'Grow your list from social audiences.' },
+        { href: '/service/seo', title: 'SEO Services', desc: 'Capture intent, nurture by email.' },
+      ]} />
+
     </div>
   );
 };

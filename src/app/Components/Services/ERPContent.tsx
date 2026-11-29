@@ -3,6 +3,7 @@ import React from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 import FaqAccordion from '../Faq/FaqAccordion';
+import RelatedServices from './RelatedServices';
 
 const ERPContent = () => {
   const faqItems = [
@@ -411,6 +412,12 @@ const ERPContent = () => {
         </div>
         <div className="cs_height_120 cs_height_lg_80"></div>
       </section>
+      <RelatedServices links={[
+        { href: '/service/crm', title: 'CRM Development', desc: 'Connect sales pipelines to ERP.' },
+        { href: '/service/lms', title: 'LMS Development', desc: 'Train your team on new processes.' },
+        { href: '/service/web-development', title: 'Web Development', desc: 'Custom dashboards and reporting.' },
+      ]} />
+
     </div>
   );
 };

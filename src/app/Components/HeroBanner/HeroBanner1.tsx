@@ -23,7 +23,7 @@ const HeroBanner1 = () => {
         <div className="container">
           <div className="cs_hero_content">
             <div className="cs_hero_thumbnail wow fadeInLeft">
-              <Image src="/assets/img/d835b88d-c208-413d-86bb-e01acd825149.jpg" alt="img" width={916} height={473} priority />
+              <Image src="/assets/img/d835b88d-c208-413d-86bb-e01acd825149.jpg" alt="AT Tech Global - d835b88d c208 413d 86bb e01acd825149" width={916} height={473} priority />
               <span className="position-absolute">
                 <svg width="83" height="96" viewBox="0 0 83 96" fill="none" xmlns="http://www.w3.org/2000/svg">
                   <path d="M29.9704 1.64006C19.3977 4.70328 10.4726 11.8488 5.15838 21.5047C-0.155859 31.1606 -1.42395 42.5361 1.63307 53.1287C3.75858 60.5162 7.89482 67.1651 13.5786 72.3307L10.8044 96L34.176 82.4964C40.4542 83.6367 46.9108 83.3022 53.038 81.5192C58.2733 80.0012 63.1589 77.4649 67.4157 74.055C71.6726 70.6452 75.2173 66.4287 77.8476 61.6463C80.4778 56.8638 82.142 51.6092 82.7451 46.1823C83.3482 40.7555 82.8785 35.2628 81.3626 30.0178C79.8489 24.7732 77.3186 19.8787 73.9164 15.614C70.5142 11.3493 66.3067 7.79784 61.5342 5.16259C56.7618 2.52734 51.5179 0.859898 46.1021 0.255493C40.6863 -0.348912 35.2047 0.121562 29.9704 1.64006Z" fill="#FF4782"/>
@@ -33,7 +33,7 @@ const HeroBanner1 = () => {
             </div>
             <div className="cs_hero_text position-relative">
               <div className="cs_hero_shape_1 position-absolute">
-                <Image src="/assets/img/star_shape.svg" alt="img" width={35} height={39}   />
+                <Image src="/assets/img/star_shape.svg" alt="" width={35} height={39}   />
               </div>
               <p className="cs_hero_subtitle cs_accent_color cs_semibold">Best Of Your Growth, Our Mission</p>
               <h1 className="cs_hero_title cs_extra_bold wow fadeInDown">Digital  Marketing <span className="cs_accent_color cs_semibold">Solutions.</span></h1>
@@ -41,13 +41,13 @@ const HeroBanner1 = () => {
                 <p className="cs_hero_text cs_medium wow fadeInRight">We deliver innovative, results-driven Digital Marketing solutions designed to accelerate growth, strengthen your brand presence, and maximize your business potential. By combining data-backed strategies, creative execution, and the latest digital technologies, we help you reach the right audience, increase engagement, and convert opportunities into measurable success. Our approach is tailored to your unique goals, ensuring sustainable growth and long-term competitive advantage in the digital landscape.</p>
                 <div className="cs_hero_feature_wrapper">
                   <Link href="/about" className="cs_totating_logo cs_heading_bg cs_radius_50 position-relative wow zoomIn">
-                  <Image src="/assets/img/circular_text.svg" alt="img" width={94} height={94}   />
+                  <Image src="/assets/img/circular_text.svg" alt="" width={94} height={94}   />
                     <div className="cs_logo_arrow cs_center">
-                      <Image src="/assets/img/icons/arrow_right.svg" alt="img" width={23} height={23}   />
+                      <Image src="/assets/img/icons/arrow_right.svg" alt="" width={23} height={23}   />
                     </div>
                   </Link>
                   <div className="cs_sales_info_wrapper cs_heading_color">
-                    <Image src="/assets/img/icons/growth_balance.svg" alt="img" width={40} height={40}   />
+                    <Image src="/assets/img/icons/growth_balance.svg" alt="AT Tech Global - growth balance" width={40} height={40}   />
                     <div className="cs_sales_info">
                       <h3 className="cs_fs_20 mb-0">85%</h3>
                       <p className="cs_fs_14 mb-0">Sales Growth</p>
@@ -61,14 +61,14 @@ const HeroBanner1 = () => {
             <div className="cs_top_content">
               <div className="cs_clients_info">
                 <a onClick={handelClick} aria-label="Play video button" className="cs_video cs_style_1 cs_video_open cs_center cs_radius_50 cs_mb_20 wow zoomIn">
-                  <Image src="https://www.freeiconspng.com/uploads/video-player-icon-15.png" alt="img" className="cs_video_bg" width={120} height={120} loading="lazy" />
-                  <Image src="/assets/img/icons/player_1.svg" alt="img" className="position-relative z-1" width={34} height={34}   />
+                  <Image src="https://www.freeiconspng.com/uploads/video-player-icon-15.png" alt="" className="cs_video_bg" width={120} height={120} loading="lazy" />
+                  <Image src="/assets/img/icons/player_1.svg" alt="AT Tech Global - player 1" className="position-relative z-1" width={34} height={34}   />
                 </a>
                 <div className="cs_clients_heading cs_mb_10">
-                  <Image src="/assets/img/icons/user_1.svg" alt="img" width={19} height={19}   />
+                  <Image src="/assets/img/icons/user_1.svg" alt="AT Tech Global - user 1" width={19} height={19}   />
                   <h3 className="cs_fs_20 mb-0">3k+ <span className="cs_fs_14 cs_medium">Satisfied client</span></h3>
                 </div>
-                <Image src="https://www.appsflyer.com/wp-content/uploads/2021/08/Active-users.jpg" alt="img" width={176} height={40} loading="lazy" />
+                <Image src="https://www.appsflyer.com/wp-content/uploads/2021/08/Active-users.jpg" alt="AT Tech Global - Active users" width={176} height={40} loading="lazy" />
               </div>
             </div>
             <div className="cs_bottom_content wow fadeInUp">

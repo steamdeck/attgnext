@@ -108,7 +108,7 @@ const Contact3 = () => {
                 <li>
                   <div className="cs_iconbox cs_style_6">
                     <span className="cs_iconbox_icon cs_center cs_radius_50 position-relative">
-                      <Image src="/assets/img/icons/head_phone.svg" alt="img" width={26} height={27}   />
+                      <Image src="/assets/img/icons/head_phone.svg" alt="AT Tech Global - head phone" width={26} height={27}   />
                     </span>
                     <div className="cs_iconbox_info">
                       <p className="cs_mb_1">Call Us For Query (UK)</p>
@@ -119,7 +119,7 @@ const Contact3 = () => {
                 <li>
                   <div className="cs_iconbox cs_style_6">
                     <span className="cs_iconbox_icon cs_center cs_radius_50 position-relative">
-                      <Image src="/assets/img/icons/head_phone.svg" alt="img" width={26} height={27}   />
+                      <Image src="/assets/img/icons/head_phone.svg" alt="AT Tech Global - head phone" width={26} height={27}   />
                     </span>
                     <div className="cs_iconbox_info">
                       <p className="cs_mb_1">Call Us For Query (India)</p>
@@ -130,7 +130,7 @@ const Contact3 = () => {
                 <li>
                   <div className="cs_iconbox cs_style_6">
                     <span className="cs_iconbox_icon cs_center cs_radius_50 position-relative">
-                      <Image src="/assets/img/icons/email_2.svg" alt="img" width={26} height={27}   />
+                      <Image src="/assets/img/icons/email_2.svg" alt="AT Tech Global - email 2" width={26} height={27}   />
                     </span>
                     <div className="cs_iconbox_info">
                       <p className="cs_mb_1">Email Anytime</p>
@@ -141,7 +141,7 @@ const Contact3 = () => {
                 <li>
                   <div className="cs_iconbox cs_style_6">
                     <span className="cs_iconbox_icon cs_center cs_radius_50 position-relative">
-                      <Image src="/assets/img/icons/location.svg" alt="img" width={26} height={27}   />
+                      <Image src="/assets/img/icons/location.svg" alt="AT Tech Global - location" width={26} height={27}   />
                     </span>
                     <div className="cs_iconbox_info">
                       <p className="cs_mb_1">Visit Our Office (UK)</p>
@@ -152,7 +152,7 @@ const Contact3 = () => {
                 <li>
                   <div className="cs_iconbox cs_style_6">
                     <span className="cs_iconbox_icon cs_center cs_radius_50 position-relative">
-                      <Image src="/assets/img/icons/location.svg" alt="img" width={26} height={27}   />
+                      <Image src="/assets/img/icons/location.svg" alt="AT Tech Global - location" width={26} height={27}   />
                     </span>
                     <div className="cs_iconbox_info">
                       <p className="cs_mb_1">Visit Our Office (India)</p>
@@ -163,7 +163,7 @@ const Contact3 = () => {
                 <li>
                   <div className="cs_iconbox cs_style_6">
                     <span className="cs_iconbox_icon cs_center cs_radius_50 position-relative">
-                      <Image src="/assets/img/icons/social.svg" alt="img" width={26} height={27}   />
+                      <Image src="/assets/img/icons/social.svg" alt="AT Tech Global - social" width={26} height={27}   />
                     </span>
                     <div className="cs_iconbox_info">
                       <p className="cs_mb_1">Connect With Us</p>

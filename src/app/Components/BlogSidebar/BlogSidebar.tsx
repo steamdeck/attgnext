@@ -41,7 +41,7 @@ const BlogSidebar = () => {
                 <div className="cs_recent_post_wrapper">
                   <div className="cs_recent_post">
                     <a className="cs_recent_post_thumb cs_radius_10" href="#" aria-label="Click to read post">
-                      <Image src="/assets/img/latest_post_1.jpg" alt="img" width={80} height={80}   />
+                      <Image src="/assets/img/latest_post_1.jpg" alt="AT Tech Global - latest post 1" width={80} height={80}   />
                     </a>
                     <div className="cs_recent_post_right">
                       <div className="cs_post_meta cs_fs_14 cs_blue_color cs_mb_9">
@@ -54,7 +54,7 @@ const BlogSidebar = () => {
                   </div>
                   <div className="cs_recent_post">
                     <a className="cs_recent_post_thumb cs_radius_10" href="#" aria-label="Click to read post">
-                      <Image src="/assets/img/latest_post_2.jpg" alt="img" width={80} height={80}   />
+                      <Image src="/assets/img/latest_post_2.jpg" alt="AT Tech Global - latest post 2" width={80} height={80}   />
                     </a>
                     <div className="cs_recent_post_right">
                       <div className="cs_post_meta cs_fs_14 cs_blue_color cs_mb_9">
@@ -67,7 +67,7 @@ const BlogSidebar = () => {
                   </div>
                   <div className="cs_recent_post">
                     <a className="cs_recent_post_thumb cs_radius_10" href="#" aria-label="Click to read post">
-                      <Image src="/assets/img/latest_post_3.jpg" alt="img" width={80} height={80}   />
+                      <Image src="/assets/img/latest_post_3.jpg" alt="AT Tech Global - latest post 3" width={80} height={80}   />
                     </a>
                     <div className="cs_recent_post_right">
                       <div className="cs_post_meta cs_fs_14 cs_blue_color cs_mb_9">

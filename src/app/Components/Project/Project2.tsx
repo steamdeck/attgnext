@@ -40,7 +40,7 @@ const Project2 = () => {
                   <div className="cs_card_overlay position-absolute"></div>
                   <img src={item.img} alt="Casestudy image" />
                   <span className="cs_card_btn cs_accent_bg cs_center cs_radius_50 position-absolute">
-                    <Image src="/assets/img/icons/arrow_right.svg" alt="img" width={23} height={23}   />
+                    <Image src="/assets/img/icons/arrow_right.svg" alt="" width={23} height={23}   />
                   </span>
                   <div className="cs_card_info position-absolute">
                     <h3 className="cs_fs_24 cs_white_color cs_mb_2">{item.title}</h3>
@@ -54,7 +54,7 @@ const Project2 = () => {
 
           </div>
           <div className="cs_case_shape_1 position-absolute">
-            <Image src="/assets/img/case_shape_1.svg" alt="img" width={381} height={1121}   />
+            <Image src="/assets/img/case_shape_1.svg" alt="" width={381} height={1121}   />
           </div>
         </div>
         <div className="cs_height_120 cs_height_lg_80"></div>

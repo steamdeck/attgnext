@@ -23,7 +23,7 @@ const HowWeDo = () => {
             <div className="cs_iconbox_wrapper wow fadeInLeft">
               <div className="cs_iconbox cs_style_1">
                 <span className="cs_iconbox_icon cs_center cs_blue_bg cs_radius_50">
-                  <Image src="/assets/img/icons/dollar_currency.svg" alt="img" width={32} height={32}   />
+                  <Image src="/assets/img/icons/dollar_currency.svg" alt="AT Tech Global - dollar currency" width={32} height={32}   />
                 </span>
                 <div className="cs_iconbox_info">
                   <h3 className="cs_fs_24 cs_mb_4">Our Mission</h3>
@@ -32,7 +32,7 @@ const HowWeDo = () => {
               </div>
               <div className="cs_iconbox cs_style_1">
                 <span className="cs_iconbox_icon cs_center cs_blue_bg cs_radius_50">
-                  <Image src="/assets/img/icons/star_2.png" alt="img" width={32} height={32}   />
+                  <Image src="/assets/img/icons/star_2.png" alt="AT Tech Global - star 2" width={32} height={32}   />
                 </span>
                 <div className="cs_iconbox_info">
                   <h3 className="cs_fs_24 cs_mb_4">Our Vision</h3>
@@ -41,7 +41,7 @@ const HowWeDo = () => {
               </div>
               <div className="cs_iconbox cs_style_1">
                 <span className="cs_iconbox_icon cs_center cs_blue_bg cs_radius_50">
-                  <Image src="/assets/img/icons/shield_check.png" alt="img" width={32} height={32}   />
+                  <Image src="/assets/img/icons/shield_check.png" alt="AT Tech Global - shield check" width={32} height={32}   />
                 </span>
                 <div className="cs_iconbox_info">
                   <h3 className="cs_fs_24 cs_mb_4">What Sets Us Apart</h3>
@@ -53,38 +53,38 @@ const HowWeDo = () => {
           <div className="col-lg-7">
             <div className="cs_working_thumbnail_wrapper cs_center position-relative">
               <div className="cs_working_thumbnail position-relative wow fadeInDown">
-                <Image src="/assets/img/ad317c5d-d87b-447f-a4f9-49f150259394.jpg" alt="img" width={275} height={369}   />
+                <Image src="/assets/img/ad317c5d-d87b-447f-a4f9-49f150259394.jpg" alt="AT Tech Global - ad317c5d d87b 447f a4f9 49f150259394" width={275} height={369}   />
                 <span className="cs_comment">
-                  <Image src="/assets/img/icons/comment.svg" alt="img" width={46} height={33}   />
+                  <Image src="/assets/img/icons/comment.svg" alt="AT Tech Global - comment" width={46} height={33}   />
                 </span>
               </div>
               <div className="cs_working_thumbnail position-relative wow fadeInUp">
-                <Image src="/assets/img/3812fc57-d7de-49fd-9b9b-57ed9bafff5f.jpg" alt="img" width={279} height={369}   />
+                <Image src="/assets/img/3812fc57-d7de-49fd-9b9b-57ed9bafff5f.jpg" alt="AT Tech Global - 3812fc57 d7de 49fd 9b9b 57ed9bafff5f" width={279} height={369}   />
                 <span className="cs_like">
-                  <Image src="/assets/img/icons/like.svg" alt="img" width={40} height={39}   />
+                  <Image src="/assets/img/icons/like.svg" alt="AT Tech Global - like" width={40} height={39}   />
                 </span>
                 <span className="cs_wheel_shape position-absolute">
-                  <Image src="/assets/img/wheel_1.svg" alt="img" width={121} height={116}   />
+                  <Image src="/assets/img/wheel_1.svg" alt="AT Tech Global - wheel 1" width={121} height={116}   />
                 </span>
               </div>
-              <Image src="/assets/img/favicon_2.svg" alt="img" width={123} height={123}   />
+              <Image src="/assets/img/favicon_2.svg" alt="" width={123} height={123}   />
             </div>
           </div>
         </div>
         <div className="cs_blob_1 position-absolute">
-          <Image src="/assets/img/mission_shape_1.svg" alt="img" width={449} height={1274}   />
+          <Image src="/assets/img/mission_shape_1.svg" alt="" width={449} height={1274}   />
         </div>
         <div className="cs_blob_2 position-absolute">
-          <Image src="/assets/img/mission_shape_2.svg" alt="img" width={463} height={1274}   />
+          <Image src="/assets/img/mission_shape_2.svg" alt="" width={463} height={1274}   />
         </div>
         <div className="cs_wave_1 position-absolute">
-          <Image src="/assets/img/spiral_1.svg" alt="img" width={63} height={132}   />
+          <Image src="/assets/img/spiral_1.svg" alt="AT Tech Global - spiral 1" width={63} height={132}   />
         </div>
         <div className="cs_wave_2 position-absolute">
-          <Image src="/assets/img/waves.svg" alt="img" width={197} height={44}   />
+          <Image src="/assets/img/waves.svg" alt="AT Tech Global - waves" width={197} height={44}   />
         </div>
         <div className="cs_rings position-absolute">
-          <Image src="/assets/img/rings.svg" alt="img" width={191} height={161}   />
+          <Image src="/assets/img/rings.svg" alt="AT Tech Global - rings" width={191} height={161}   />
         </div>
       </div>
       <div className="cs_height_120 cs_height_lg_80"></div>

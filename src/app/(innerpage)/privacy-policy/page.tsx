@@ -16,13 +16,11 @@ export async function generateMetadata(): Promise<Metadata> {
 
 import React from 'react';
 import BreadCumb from '../../Components/Common/BreadCumb';
-import SEOHead from '../../Components/Common/SEOHead';
 
 const PrivacyPolicyPage = () => {
   return (
     <>
-      <SEOHead route="/privacy-policy" />
-      <div>
+<div>
       <BreadCumb
         bgimg="https://placeholdr.ai/8f9e3f1a-c3b5-4361-a45f-bdb0661ea3a0/1024/412"
         Title="Privacy Policy"

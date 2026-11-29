@@ -55,7 +55,7 @@ export default function Header1({ variant } : any ) {
           <div className="cs_main_header_in">
             <div className="cs_main_header_left">
             <Link className="cs_site_branding" href="/">
-            <Image src="/assets/img/logo-3.png" alt="img" width={110} height={450}   />
+            <Image src="/assets/img/logo-3.png" alt="AT Tech Global - logo 3" width={110} height={450}   />
               </Link>
               </div>
               <div className="cs_main_header_center">

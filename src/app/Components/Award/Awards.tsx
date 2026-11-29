@@ -18,7 +18,7 @@ const Awards  = () => {
               <div className="cs_iconbox cs_style_2">
                 <div className="cs_image_layer cs_style_1">
                   <div className="cs_image_layer_in cs_radius_20">
-                    <Image src="/assets/img/award_1.jpg" alt="img" width={331} height={366}   />
+                    <Image src="/assets/img/award_1.jpg" alt="AT Tech Global - award 1" width={331} height={366}   />
                   </div>
                 </div>
                 <Link href="/service/service-details" aria-label="Click to view service" className="cs_iconbox_icon cs_center cs_radius_50">
@@ -37,7 +37,7 @@ const Awards  = () => {
               <div className="cs_iconbox cs_style_2">
                 <div className="cs_image_layer cs_style_1">
                   <div className="cs_image_layer_in cs_radius_20">
-                    <Image src="/assets/img/award_1.jpg" alt="img" width={331} height={366}   />
+                    <Image src="/assets/img/award_1.jpg" alt="AT Tech Global - award 1" width={331} height={366}   />
                   </div>
                 </div>
                 <Link href="/service/service-details" aria-label="Click to view service" className="cs_iconbox_icon cs_center cs_radius_50">
@@ -56,7 +56,7 @@ const Awards  = () => {
               <div className="cs_iconbox cs_style_2">
                 <div className="cs_image_layer cs_style_1">
                   <div className="cs_image_layer_in cs_radius_20">
-                      <Image src="/assets/img/award_1.jpg" alt="img" width={331} height={366}   />
+                      <Image src="/assets/img/award_1.jpg" alt="AT Tech Global - award 1" width={331} height={366}   />
                   </div>
                 </div>
                 <Link href="/service/service-details" aria-label="Click to view service" className="cs_iconbox_icon cs_center cs_radius_50">
@@ -75,7 +75,7 @@ const Awards  = () => {
               <div className="cs_iconbox cs_style_2">
                 <div className="cs_image_layer cs_style_1">
                   <div className="cs_image_layer_in cs_radius_20">
-                    <Image src="/assets/img/award_1.jpg" alt="img" width={331} height={366}   />
+                    <Image src="/assets/img/award_1.jpg" alt="AT Tech Global - award 1" width={331} height={366}   />
                   </div>
                 </div>
                 <Link href="/service/service-details" aria-label="Click to view service" className="cs_iconbox_icon cs_center cs_radius_50">
@@ -92,10 +92,10 @@ const Awards  = () => {
             </div>
           </div>
           <div className="cs_award_shape_1 position-absolute">
-            <Image src="/assets/img/spiral_1.svg" alt="img" width={63} height={132}   />
+            <Image src="/assets/img/spiral_1.svg" alt="AT Tech Global - spiral 1" width={63} height={132}   />
           </div>
           <div className="cs_award_shape_2 position-absolute">
-            <Image src="/assets/img/award_shape_1.svg" alt="img" width={381} height={1184}   />
+            <Image src="/assets/img/award_shape_1.svg" alt="" width={381} height={1184}   />
           </div>
         </div>
         <div className="cs_height_120 cs_height_lg_80"></div>

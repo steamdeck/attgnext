@@ -33,7 +33,7 @@ const BlogDetails = () => {
                   <div className="cs_recent_post_wrapper">
                     <div className="cs_recent_post">
                       <a className="cs_recent_post_thumb cs_radius_10" href="#" aria-label="Click to read post">
-                      <Image src="/assets/img/latest_post_1.jpg" alt="img" width={80} height={80}   />
+                      <Image src="/assets/img/latest_post_1.jpg" alt="AT Tech Global - latest post 1" width={80} height={80}   />
                       </a>
                       <div className="cs_recent_post_right">
                         <div className="cs_post_meta cs_fs_14 cs_blue_color cs_mb_9">
@@ -46,7 +46,7 @@ const BlogDetails = () => {
                     </div>
                     <div className="cs_recent_post">
                       <a className="cs_recent_post_thumb cs_radius_10" href="#" aria-label="Click to read post">
-                      <Image src="/assets/img/latest_post_2.jpg" alt="img" width={80} height={80}   />
+                      <Image src="/assets/img/latest_post_2.jpg" alt="AT Tech Global - latest post 2" width={80} height={80}   />
                       </a>
                       <div className="cs_recent_post_right">
                         <div className="cs_post_meta cs_fs_14 cs_blue_color cs_mb_9">
@@ -59,7 +59,7 @@ const BlogDetails = () => {
                     </div>
                     <div className="cs_recent_post">
                       <a className="cs_recent_post_thumb cs_radius_10" href="#" aria-label="Click to read post">
-                     <Image src="/assets/img/latest_post_3.jpg" alt="img" width={80} height={80}   />
+                     <Image src="/assets/img/latest_post_3.jpg" alt="AT Tech Global - latest post 3" width={80} height={80}   />
                       </a>
                       <div className="cs_recent_post_right">
                         <div className="cs_post_meta cs_fs_14 cs_blue_color cs_mb_9">
@@ -115,10 +115,10 @@ const BlogDetails = () => {
                 <p>Managed IT services providers offer access to a team of IT experts with specialized knowledge and experience in a wide range of IT solutions and technologies. This enables small businesses to leverage the expertise of the managed IT services provider to develop and implement the best IT solutions for their unique needs. It also ensures that small businesses are always up-to-date with the latest IT trends and technologies. hey proactively monitor IT systems and networks, identifying and resolving issues before they cause disruptions. They also provide regular maintenance and updates, ensuring that IT infrastructure is running at peak performance. This enables small businesses to focus on their </p>
                 <div className="row cs_row_gap_30 cs_gap_y_30 cs_mb_33">
                   <div className="col-md-6 wow fadeInLeft">
-                    <Image src="/assets/img/post_gallery_1.jpg" alt="img" width={362} height={342} className="w-100 h-100 cs_radius_15"   />
+                    <Image src="/assets/img/post_gallery_1.jpg" alt="AT Tech Global - post gallery 1" width={362} height={342} className="w-100 h-100 cs_radius_15"   />
                   </div>
                   <div className="col-md-6 wow fadeInRight">
-                    <Image src="/assets/img/post_gallery_2.jpg" alt="img" width={362} height={342} className="w-100 h-100 cs_radius_15"   />
+                    <Image src="/assets/img/post_gallery_2.jpg" alt="AT Tech Global - post gallery 2" width={362} height={342} className="w-100 h-100 cs_radius_15"   />
                   </div>
                 </div>
                 <p>Quickly build covalent data after turnkey content. Distinctively reconceptualize customized growth strategies via prospective potentialities. Professionally pursue cutting-edge web-readiness vis-a-vis just in time infrastructures. Conveniently target client-based systems with turnkey sources.</p>
@@ -136,7 +136,7 @@ const BlogDetails = () => {
               <div className="cs_height_80 cs_height_lg_60"></div>
               <div className="cs_author_card cs_radius_15 wow fadeInDown">
                 <div className="cs_author_thumbnail cs_radius_15">
-                  <Image src="/assets/img/post_author.jpg" alt="img" width={189} height={189}   />
+                  <Image src="/assets/img/post_author.jpg" alt="AT Tech Global - post author" width={189} height={189}   />
                 </div>
                 <div className="cs_author_info">
                   <h3 className="cs_fs_24 cs_semibold cs_mb_2">William Benjamin</h3>
@@ -150,7 +150,7 @@ const BlogDetails = () => {
                 <ul className="cs_comment_list cs_heading_font cs_mp_0">
                   <li className="cs_comment_body position-relative">
                     <div className="cs_comment_thumbnail cs_radius_15">
-                      <Image src="/assets/img/client_1.jpg" alt="img" width={110} height={110}   />
+                      <Image src="/assets/img/client_1.jpg" alt="AT Tech Global - client 1" width={110} height={110}   />
                     </div>
                     <div className="cs_comment_info">
                       <p className="cs_fs_14 cs_medium mb-0">15 Jun, 2024</p>
@@ -161,7 +161,7 @@ const BlogDetails = () => {
                   </li>
                   <li className="cs_comment_body position-relative">
                     <div className="cs_comment_thumbnail cs_radius_15">
-                      <Image src="/assets/img/client_2.jpg" alt="img" width={110} height={110}   />
+                      <Image src="/assets/img/client_2.jpg" alt="AT Tech Global - client 2" width={110} height={110}   />
                     </div>
                     <div className="cs_comment_info">
                       <p className="cs_fs_14 cs_medium mb-0">15 Jun, 2024</p>
@@ -172,7 +172,7 @@ const BlogDetails = () => {
                   </li>
                   <li className="cs_comment_body position-relative">
                     <div className="cs_comment_thumbnail cs_radius_15">
-                      <Image src="/assets/img/client_3.jpg" alt="img" width={110} height={110}   />
+                      <Image src="/assets/img/client_3.jpg" alt="AT Tech Global - client 3" width={110} height={110}   />
                     </div>
                     <div className="cs_comment_info">
                       <p className="cs_fs_14 cs_medium mb-0">15 Jun, 2024</p>

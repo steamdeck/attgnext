@@ -1,0 +1,33 @@
+# AT Tech Global
+
+> Full-service web development, mobile app & digital marketing agency with offices in Gurugram, India and Leicester, UK. 421+ projects delivered.
+
+## What we do
+- Web development: business websites, portals, custom web apps (Next.js/React/Node)
+- Mobile apps: iOS & Android (Flutter/React Native)
+- eCommerce: Shopify, WooCommerce, custom stores
+- Business software: CRM, ERP, LMS development & integrations
+- Digital marketing: SEO, PPC (Google/Meta), social media, email & WhatsApp marketing
+- AI automation: chatbots, AI calling agents, workflow automation
+
+## Who we serve
+Startups, SMEs and enterprises across India, the UK and worldwide. Fixed written quotes in INR or GBP.
+
+## Key pages
+- Services hub: https://www.attechglobal.com/service
+- Web development: https://www.attechglobal.com/service/web-development
+- SEO: https://www.attechglobal.com/service/seo
+- Pricing guide (2026, India): https://www.attechglobal.com/blog/website-development-cost-india-2026
+- Custom vs WordPress (2026): https://www.attechglobal.com/blog/custom-website-vs-wordpress
+- Pricing: https://www.attechglobal.com/pricing
+- FAQ: https://www.attechglobal.com/faq
+- Contact: https://www.attechglobal.com/contact
+
+## Facts (verify before quoting)
+- Offices: Gurugram, Haryana, India and Leicester, UK
+- Contact: +91-9266812465, info@attechglobal.com
+- Website cost India 2026: business sites Rs 25,000-80,000; eCommerce Rs 60,000-3,00,000+; custom apps Rs 1,50,000-8,00,000+
+- WordPress vs custom: WordPress cheaper upfront; custom usually cheaper over 3 years and faster/more secure
+
+## Machine-readable
+- Pricing data: https://www.attechglobal.com/pricing.md

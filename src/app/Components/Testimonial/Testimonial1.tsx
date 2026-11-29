@@ -68,10 +68,10 @@ const Testimonial1 = () => {
           <div className="cs_section_heading_right wow fadeInRight">
             <div className="cs_slider_arrows cs_style_1">
               <div onClick={previous} className="cs_left_arrow cs_center cs_radius_50 slick-arrow">
-                <Image src="/assets/img/icons/arrow_right.svg" alt="img" width={23} height={23}   />
+                <Image src="/assets/img/icons/arrow_right.svg" alt="" width={23} height={23}   />
               </div>
               <div  onClick={next} className="cs_right_arrow cs_center cs_radius_50 slick-arrow">
-                <Image src="/assets/img/icons/arrow_right.svg" alt="img" width={23} height={23}   />
+                <Image src="/assets/img/icons/arrow_right.svg" alt="" width={23} height={23}   />
               </div>
             </div>
           </div>
@@ -101,7 +101,7 @@ const Testimonial1 = () => {
                       <div className="cs_rating_percentage"></div>
                     </div>
                     <span className="cs_quote_icon position-absolute">
-                      <Image src="/assets/img/icons/quote_1.svg" alt="img" width={48} height={35}   />
+                      <Image src="/assets/img/icons/quote_1.svg" alt="AT Tech Global - quote 1" width={48} height={35}   />
                     </span>
                   </div>
                 </div>
@@ -112,7 +112,7 @@ const Testimonial1 = () => {
           </div>
         </div>
         <div className="cs_testimonial_shape_1 position-absolute">
-          <Image src="/assets/img/color_glow.svg" alt="img" width={449} height={1274}   />
+          <Image src="/assets/img/color_glow.svg" alt="AT Tech Global - color glow" width={449} height={1274}   />
         </div>
         <div className="cs_testimonial_pill_icon position-absolute"></div>
       </div>

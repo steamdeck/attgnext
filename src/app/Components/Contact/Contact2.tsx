@@ -7,7 +7,7 @@ const Contact2 = () => {
         <div className="cs_height_120 cs_height_lg_80"></div>
         <div className="container">
           <div className="cs_contact_thumbnail_2 z-0">
-            <Image src="https://placeholders.io/600/400/contact-form?style=photographic&seed=42" alt="img" width={717} height={576} unoptimized={true} />
+            <Image src="https://placeholders.io/600/400/contact-form?style=photographic&seed=42" alt="AT Tech Global - contact form" width={717} height={576} unoptimized={true} />
           </div>
           <div className="row cs_gap_y_30 position-relative z-1">
             <div className="col-lg-5">
@@ -94,10 +94,10 @@ const Contact2 = () => {
             </div>
           </div>
           <div className="cs_contact_shape_8 position-absolute z-0">
-           <Image src="/assets/img/circle_1.svg" alt="img" width={93} height={93}   />
+           <Image src="/assets/img/circle_1.svg" alt="AT Tech Global - circle 1" width={93} height={93}   />
           </div>
           <div className="cs_contact_shape_9 position-absolute z-0">
-            <Image src="/assets/img/circle_1.svg" alt="img" width={93} height={93}   />
+            <Image src="/assets/img/circle_1.svg" alt="AT Tech Global - circle 1" width={93} height={93}   />
           </div>
         </div>
 

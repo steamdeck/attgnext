@@ -34,18 +34,15 @@ import {
   DynamicServices1, 
   DynamicTeam1 
 } from './Components/Common/DynamicWrapper';
-import SEOHead from './Components/Common/SEOHead';
 import SchemaOrg from './Components/Common/SchemaOrg';
 import ClientWhatsAppButton from './Components/Common/ClientWhatsAppButton';
 
 const HomePage = () => {
     return (
         <>
-            <SEOHead 
-                route="/"
-            />
-            <SchemaOrg type="website" />
+<SchemaOrg type="website" />
             <SchemaOrg type="organization" />
+            <SchemaOrg type="localbusiness" />
             <div className='main-page-area'>
                 <Header1 />
                 <HeroBanner1 />

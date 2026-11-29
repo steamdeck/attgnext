@@ -17,13 +17,11 @@ export async function generateMetadata(): Promise<Metadata> {
 import React from 'react';
 import BreadCumb from '../../Components/Common/BreadCumb';
 import Faq1 from '../../Components/Faq/Faq1';
-import SEOHead from '../../Components/Common/SEOHead';
 
 const page = () => {
   return (
     <>
-      <SEOHead route="/faq" />
-      <div>
+<div>
                <BreadCumb
                 bgimg="https://placeholdr.ai/fff247ec-b78f-4f20-a201-28b993c3fa80/1024/412"
                 Title="FAQ's"

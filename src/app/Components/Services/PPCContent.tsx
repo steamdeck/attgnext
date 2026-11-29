@@ -3,6 +3,7 @@ import React from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 import FaqAccordion from '../Faq/FaqAccordion';
+import RelatedServices from './RelatedServices';
 
 const PPCContent = () => {
   const faqItems = [
@@ -409,6 +410,12 @@ const PPCContent = () => {
         </div>
         <div className="cs_height_120 cs_height_lg_80"></div>
       </section>
+      <RelatedServices links={[
+        { href: '/service/seo', title: 'SEO Services', desc: 'Lower CAC with compounding organic traffic.' },
+        { href: '/service/smm', title: 'Social Media Marketing', desc: 'Retarget ad clicks into followers.' },
+        { href: '/service/web-development', title: 'Web Development', desc: 'Landing pages that convert ad clicks.' },
+      ]} />
+
     </div>
   );
 };

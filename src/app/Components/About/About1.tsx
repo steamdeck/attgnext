@@ -41,7 +41,7 @@ const About1 = () => {
           <div className="col-lg-6">
             <div className="cs_about_thumbnail_wrapper wow fadeInUp">
               <div className="cs_about_thumbnail position-relative">
-                <Image src="/assets/img/0ac59dd4-e925-4b6b-b16a-b5b6a6170224.jpg" alt="img" width={260} height={353} />
+                <Image src="/assets/img/0ac59dd4-e925-4b6b-b16a-b5b6a6170224.jpg" alt="AT Tech Global - 0ac59dd4 e925 4b6b b16a b5b6a6170224" width={260} height={353} />
                 <div className="cs_project_infobox_wrapper">
                   <div className="cs_project_infobox cs_blue_bg">
                     <h3 className="cs_fs_48 cs_white_color">421+</h3>
@@ -49,23 +49,23 @@ const About1 = () => {
                   </div>
                 </div>
                 <div className="cs_vector_shape position-absolute">
-                  <Image src="/assets/img/vector_line.svg" alt="img" width={57} height={19} />
+                  <Image src="/assets/img/vector_line.svg" alt="AT Tech Global - vector line" width={57} height={19} />
                 </div>
               </div>
               <div className="cs_about_thumbnail position-relative">
-                <Image src="/assets/img/13e7b2e9-d112-41d9-a700-109bf7f8ec1d.jpg" alt="img" width={269} height={453} />
+                <Image src="/assets/img/13e7b2e9-d112-41d9-a700-109bf7f8ec1d.jpg" alt="AT Tech Global - 13e7b2e9 d112 41d9 a700 109bf7f8ec1d" width={269} height={453} />
                 <div className="cs_about_shape_3 position-absolute">
-                  <Image src="/assets/img/about_shape_1.svg" alt="img" width={99} height={86} />
+                  <Image src="/assets/img/about_shape_1.svg" alt="" width={99} height={86} />
                 </div>
               </div>
             </div>
           </div>
         </div>
         <div className="cs_about_shape_1 position-absolute">
-          <Image src="/assets/img/blob_shape.svg" alt="img" width={831} height={932} />
+          <Image src="/assets/img/blob_shape.svg" alt="" width={831} height={932} />
         </div>
         <div className="cs_about_shape_2 position-absolute">
-          <Image src="/assets/img/circle_1.svg" alt="img" width={93} height={93} />
+          <Image src="/assets/img/circle_1.svg" alt="AT Tech Global - circle 1" width={93} height={93} />
         </div>
       </div>
       <div className="cs_height_120 cs_height_lg_80"></div>

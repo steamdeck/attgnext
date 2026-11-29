@@ -17,7 +17,7 @@ const PricingCard2 = ({addclass,name,content1,content2,price,duration,featurelis
           <ul className="cs_pricing_feature_list cs_medium cs_mp_0">
           {featurelist?.map((item, index) => (
             <li key={index}>
-              <Image src="/assets/img/icons/checkmark_2.svg" alt="img" width={16} height={16}   />
+              <Image src="/assets/img/icons/checkmark_2.svg" alt="AT Tech Global - checkmark 2" width={16} height={16}   />
               <span>{item}</span>
             </li>
             ))}

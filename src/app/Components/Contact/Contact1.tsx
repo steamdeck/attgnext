@@ -59,28 +59,28 @@ const Contact1 = () => {
         </div>
         </div>
         <div className="cs_contact_shape_1 position-absolute z-0">
-          <Image src="/assets/img/contact_shape_1.svg" alt="img" width={219} height={573}   />
+          <Image src="/assets/img/contact_shape_1.svg" alt="" width={219} height={573}   />
         </div>
         <div className="cs_contact_shape_3 position-absolute z-0">
-          <Image src="/assets/img/star_shape_1.svg" alt="img" width={26} height={37}   />
+          <Image src="/assets/img/star_shape_1.svg" alt="" width={26} height={37}   />
         </div>
         <div className="cs_contact_shape_4 position-absolute z-0">
-          <Image src="/assets/img/star_shape_1.svg" alt="img" width={26} height={37}   />
+          <Image src="/assets/img/star_shape_1.svg" alt="" width={26} height={37}   />
         </div>
         <div className="cs_contact_shape_5 position-absolute z-0">
-          <Image src="/assets/img/star_shape_1.svg" alt="img" width={26} height={37}   />
+          <Image src="/assets/img/star_shape_1.svg" alt="" width={26} height={37}   />
         </div>
         <div className="cs_contact_shape_6 position-absolute z-0">
-          <Image src="/assets/img/star_shape_1.svg" alt="img" width={26} height={37}   />
+          <Image src="/assets/img/star_shape_1.svg" alt="" width={26} height={37}   />
         </div>
         <div className="cs_contact_shape_7 position-absolute z-0">
-          <Image src="/assets/img/star_shape_1.svg" alt="img" width={26} height={37}   />
+          <Image src="/assets/img/star_shape_1.svg" alt="" width={26} height={37}   />
         </div>
         <div className="cs_contact_shape_8 position-absolute z-0">
-          <Image src="/assets/img/circle_1.svg" alt="img" width={93} height={93}   />
+          <Image src="/assets/img/circle_1.svg" alt="AT Tech Global - circle 1" width={93} height={93}   />
         </div>
         <div className="cs_contact_shape_9 position-absolute z-0">
-          <Image src="/assets/img/circle_1.svg" alt="img" width={93} height={93}   />
+          <Image src="/assets/img/circle_1.svg" alt="AT Tech Global - circle 1" width={93} height={93}   />
         </div>
     </section>
     );

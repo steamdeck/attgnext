@@ -17,13 +17,11 @@ export async function generateMetadata(): Promise<Metadata> {
 import React from 'react';
 import BreadCumb from '../../Components/Common/BreadCumb';
 import Team3 from '../../Components/Team/Team3';
-import SEOHead from '../../Components/Common/SEOHead';
 
 const page = () => {
   return (
     <>
-      <SEOHead route="/team" />
-      <div>
+<div>
              <BreadCumb
                 bgimg="/assets/img/page_header.jpg"
                 Title="Team"

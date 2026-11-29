@@ -10,7 +10,7 @@ const HowWeDo2 = () => {
           <div className="row cs_gap_y_40">
             <div className="col-lg-5 wow fadeInLeft">
               <div className="cs_about_thumbnail">
-                <Image src="/assets/img/about_img_3.png" alt="img" width={564} height={524}   />
+                <Image src="/assets/img/about_img_3.png" alt="AT Tech Global - about img 3" width={564} height={524}   />
               </div>
             </div>
             <div className="col-lg-7">
@@ -39,7 +39,7 @@ const HowWeDo2 = () => {
                     </div>
                     <div className="cs_client_review_content">
                       <div className="cs_client_thumb">
-                        <Image src="/assets/img/upwork.svg" alt="img" width={73} height={22}   />
+                        <Image src="/assets/img/upwork.svg" alt="AT Tech Global - upwork" width={73} height={22}   />
                       </div>
                       <div className="cs_rating" data-rating="4.5">
                         <div className="cs_rating_percentage"></div>
@@ -51,13 +51,13 @@ const HowWeDo2 = () => {
             </div>
           </div>
           <div className="cs_about_shape_4 position-absolute wow fadeInLeft">
-            <Image src="/assets/img/about_shape_2.svg" alt="img" width={242} height={219}   />
+            <Image src="/assets/img/about_shape_2.svg" alt="" width={242} height={219}   />
           </div>
           <div className="cs_about_shape_5 position-absolute">
-            <Image src="/assets/img/about_shape_3.svg" alt="img" width={98} height={98}   />
+            <Image src="/assets/img/about_shape_3.svg" alt="" width={98} height={98}   />
           </div>
           <div className="cs_about_shape_6 position-absolute">
-            <Image src="/assets/img/about_shape_4.svg" alt="img" width={119} height={178}   />
+            <Image src="/assets/img/about_shape_4.svg" alt="" width={119} height={178}   />
           </div>
         </div>
         <div className="cs_height_120 cs_height_lg_80"></div>

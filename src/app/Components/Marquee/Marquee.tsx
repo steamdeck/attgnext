@@ -8,45 +8,45 @@ const Marquee = () => {
         <div className="cs_horizontal_slider_in">
           <div className="cs_brands_list cs_fs_22 cs_heading_color cs_gallery_list">
             <div>
-              <Image src="/assets/img/icons/checkmark.svg" alt="img" width={23} height={22}   />
+              <Image src="/assets/img/icons/checkmark.svg" alt="AT Tech Global - checkmark" width={23} height={22}   />
               <span>Transforming Vision into Digital Reality</span>
             </div>
             <div>
-            <Image src="/assets/img/icons/checkmark.svg" alt="img" width={23} height={22}   />
+            <Image src="/assets/img/icons/checkmark.svg" alt="AT Tech Global - checkmark" width={23} height={22}   />
               <span>Your Digital Success Starts Here</span>
             </div>
             <div>
-            <Image src="/assets/img/icons/checkmark.svg" alt="img" width={23} height={22}   />
+            <Image src="/assets/img/icons/checkmark.svg" alt="AT Tech Global - checkmark" width={23} height={22}   />
               <span>Fueling Your Brands Digital Evolution</span>
             </div>
             <div>
-            <Image src="/assets/img/icons/checkmark.svg" alt="img" width={23} height={22}   />
+            <Image src="/assets/img/icons/checkmark.svg" alt="AT Tech Global - checkmark" width={23} height={22}   />
               <span>Driving Growth in the Digital Age</span>
             </div>
             <div>
-           <Image src="/assets/img/icons/checkmark.svg" alt="img" width={23} height={22}   />
+           <Image src="/assets/img/icons/checkmark.svg" alt="AT Tech Global - checkmark" width={23} height={22}   />
               <span>Your Digital Success Starts Here</span>
             </div>
           </div>
           <div className="cs_brands_list cs_fs_22 cs_heading_color cs_gallery_list">
             <div>
-           <Image src="/assets/img/icons/checkmark.svg" alt="img" width={23} height={22}   />
+           <Image src="/assets/img/icons/checkmark.svg" alt="AT Tech Global - checkmark" width={23} height={22}   />
               <span>Transforming Vision into Digital Reality</span>
             </div>
             <div>
-           <Image src="/assets/img/icons/checkmark.svg" alt="img" width={23} height={22}   />
+           <Image src="/assets/img/icons/checkmark.svg" alt="AT Tech Global - checkmark" width={23} height={22}   />
               <span>Your Digital Success Starts Here</span>
             </div>
             <div>
-            <Image src="/assets/img/icons/checkmark.svg" alt="img" width={23} height={22}   />
+            <Image src="/assets/img/icons/checkmark.svg" alt="AT Tech Global - checkmark" width={23} height={22}   />
               <span>Fueling Your Brands Digital Evolution</span>
             </div>
             <div>
-            <Image src="/assets/img/icons/checkmark.svg" alt="img" width={23} height={22}   />
+            <Image src="/assets/img/icons/checkmark.svg" alt="AT Tech Global - checkmark" width={23} height={22}   />
               <span>Driving Growth in the Digital Age</span>
             </div>
             <div>
-            <Image src="/assets/img/icons/checkmark.svg" alt="img" width={23} height={22}   />
+            <Image src="/assets/img/icons/checkmark.svg" alt="AT Tech Global - checkmark" width={23} height={22}   />
               <span>Your Digital Success Starts Here</span>
             </div>
           </div>

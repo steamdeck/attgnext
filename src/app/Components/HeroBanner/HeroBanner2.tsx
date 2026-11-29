@@ -28,9 +28,9 @@ const HeroBanner2 = () => {
       <div className="container-fluid">
         <div className="cs_hero_content">
           <div className="cs_hero_thumbnail">
-            <Image src="/assets/img/hero_img_2.png" alt="img" width={928} height={815}   />
+            <Image src="/assets/img/hero_img_2.png" alt="AT Tech Global - hero img 2" width={928} height={815}   />
             <span className="cs_reviewbox position-absolute wow fadeInLeft">
-              <Image src="/assets/img/5-starbox.png" alt="img" width={341} height={188}   />
+              <Image src="/assets/img/5-starbox.png" alt="AT Tech Global - 5 starbox" width={341} height={188}   />
             </span>
           </div>
           <div className="cs_hero_text_wrapper position-relative z-1">
@@ -46,11 +46,11 @@ const HeroBanner2 = () => {
             </div>
           </div>
           <div className="cs_marketing_graph_content_wrapper cs_white_bg cs_radius_10 position-absolute wow zoomIn">
-            <Image src="/assets/img/sales_trends.png" alt="img" width={200} height={180}   />
+            <Image src="/assets/img/sales_trends.png" alt="AT Tech Global - sales trends" width={200} height={180}   />
           </div>
         </div>
         <div className="cs_hero_shape_1 position-absolute">
-          <Image src="/assets/img/rocket_1.png" alt="img" width={126} height={128}   />
+          <Image src="/assets/img/rocket_1.png" alt="AT Tech Global - rocket 1" width={126} height={128}   />
         </div>
       </div>
 
