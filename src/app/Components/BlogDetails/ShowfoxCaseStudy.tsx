@@ -179,6 +179,7 @@ const ShowfoxCaseStudy = () => {
 
                 <h2>Could Your Business Use the Same Playbook?</h2>
                 <p>The ShowFox pattern — fast custom front end, topical hub pages, an editorial journal, and disciplined on-page SEO — transfers directly to eCommerce catalogues, real-estate listings, course directories, and multi-location service businesses. If that sounds like your project, our <Link href="/contact">contact team</Link> responds with itemized estimates, and our <Link href="/pricing">pricing page</Link> shows typical ranges.</p>
+                <p>Curious how the rest of the movie-site world builds? We verified it directly: see <Link href="/blog/movie-review-sites-nextjs-stack-check">what stack IMDb, Rotten Tomatoes and nine other movie sites really run</Link> — most of the giants don&apos;t use Next.js at all.</p>
 
                 <blockquote>
                   <svg width="80" height="80" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">

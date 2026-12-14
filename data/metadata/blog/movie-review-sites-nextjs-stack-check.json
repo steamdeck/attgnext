@@ -1,0 +1,20 @@
+{
+  "id": 1771103606351,
+  "route": "/blog/movie-review-sites-nextjs-stack-check",
+  "page_name": "Movie Sites Next.js Stack Check Blog Post",
+  "title": "What Stack Do Movie Sites Really Run? We Checked IMDb, Rotten Tomatoes & Co. for Next.js",
+  "meta_title": "What Stack Do Movie Sites Really Run? IMDb, Rotten Tomatoes & Co. Checked | AT Tech Global",
+  "meta_description": "We checked IMDb, Rotten Tomatoes, Letterboxd, Metacritic, TMDB, JustWatch, Tudum & Plex for Next.js. Verified findings table, why giants skip frameworks, where Next.js wins.",
+  "keywords": "movie review websites next.js, imdb tech stack, rotten tomatoes tech stack, letterboxd tech stack, what stack do movie sites use, next.js examples",
+  "og_title": "What Stack Do Movie Sites Really Run? (Verified Check)",
+  "og_description": "We fetched 10 famous movie-site homepages and checked for Next.js fingerprints. Most giants don't run it — here's the verified table and where Next.js actually wins.",
+  "og_image": "https://www.attechglobal.com/assets/img/casestudy_2.jpg",
+  "canonical_url": "https://www.attechglobal.com/blog/movie-review-sites-nextjs-stack-check",
+  "robots_index": true,
+  "robots_follow": true,
+  "twitter_title": "What Stack Do Movie Sites Really Run? Verified Next.js Check",
+  "twitter_description": "We fetched 10 famous movie-site homepages and checked for Next.js fingerprints. Most giants don't run it — verified table + where Next.js wins.",
+  "twitter_image": "https://www.attechglobal.com/assets/img/casestudy_2.jpg",
+  "created_at": "2026-12-14T00:00:00.000Z",
+  "updated_at": "2026-12-14T00:00:00.000Z"
+}
