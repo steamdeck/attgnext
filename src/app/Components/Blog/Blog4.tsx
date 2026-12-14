@@ -5,6 +5,7 @@ import React from 'react';
 const Blog4 = () => {
 
     const chooseContent = [
+        {img:'/assets/img/casestudy_1.jpg', title:'How We Built ShowFox: A Next.js Movie & TV Guide (Case Study)', content:'Web Development', link:'/blog/building-showfox-movie-tv-guide', date:'14'},
         {img:'/assets/img/custom-website-vs-wordpress-cost-2026.jpg', title:'Custom Website vs WordPress (2026): Which Is Cheaper in the Long Run?', content:'Web Development', link:'/blog/custom-website-vs-wordpress', date:'25'},
         {img:'/assets/img/website-development-cost-india-2026.jpg', title:'Website Development Cost in India (2026): Gurgaon Price Guide', content:'Web Development', link:'/blog/website-development-cost-india-2026', date:'23'},
         {img:'https://i.ibb.co/B5JBLqQv/Gurgaon-Digital-Marketing-Sprouting-in-New-Strategy.jpg', title:'Gurgaon Digital Marketing Sprouting in New Strategy.', content:'Digital Marketing', link:'/blog/gurgaon-digital-marketing-sprouting-new-strategy', date:'29'},

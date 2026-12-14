@@ -1,0 +1,20 @@
+{
+  "id": 1771103606350,
+  "route": "/blog/building-showfox-movie-tv-guide",
+  "page_name": "How We Built ShowFox Blog Post",
+  "title": "How We Built ShowFox: A Next.js Movie & TV Guide (Case Study)",
+  "meta_title": "How We Built ShowFox: A Next.js Movie & TV Guide (Case Study) | AT Tech Global",
+  "meta_description": "First-hand case study: how AT Tech Global designed and built ShowFox, a Next.js movie & TV guide with genre hubs, an editorial journal, and search. Architecture, SEO setup & lessons.",
+  "keywords": "showfox, movie guide website, tv show guide, next.js case study, content website development, entertainment website development",
+  "og_title": "How We Built ShowFox: A Next.js Movie & TV Guide (Case Study)",
+  "og_description": "Architecture, SEO setup, and lessons from building our own sister project — a fast, search-friendly movie & TV discovery site.",
+  "og_image": "https://www.attechglobal.com/assets/img/casestudy_1.jpg",
+  "canonical_url": "https://www.attechglobal.com/blog/building-showfox-movie-tv-guide",
+  "robots_index": true,
+  "robots_follow": true,
+  "twitter_title": "How We Built ShowFox: Next.js Movie & TV Guide Case Study",
+  "twitter_description": "Architecture, SEO setup, and lessons from building our own sister project — a fast, search-friendly movie & TV discovery site.",
+  "twitter_image": "https://www.attechglobal.com/assets/img/casestudy_1.jpg",
+  "created_at": "2026-12-14T00:00:00.000Z",
+  "updated_at": "2026-12-14T00:00:00.000Z"
+}
