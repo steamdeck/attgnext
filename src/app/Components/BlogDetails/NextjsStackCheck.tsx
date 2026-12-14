@@ -22,7 +22,7 @@ const faqs = [
   {
     question: 'Which famous movie sites actually run on Next.js?',
     answer:
-      'Of the well-known movie and TV sites we tested, Plex is the one we could positively confirm: its homepage ships _next/static asset paths including the data-precedence="next" attribute emitted by Next.js App Router CSS handling. Netflix\u2019s Tudum editorial site renders React markup and is widely reported to use Next.js, though we could not independently confirm the framework from its markup. Our own sister project ShowFox also runs on Next.js.'
+      'Of the well-known movie and TV sites we tested, Plex is the one we could positively confirm: its homepage ships _next/static asset paths including the data-precedence="next" attribute emitted by Next.js App Router CSS handling. Netflix\u2019s Tudum editorial site renders React markup and is widely reported to use Next.js, though we could not independently confirm the framework from its markup. ShowFox, a movie and TV guide, is another confirmed Next.js example.'
   },
   {
     question: 'Why don\u2019t big sites like IMDb and Rotten Tomatoes use Next.js?',
@@ -30,9 +30,9 @@ const faqs = [
       'Scale and history. Sites serving hundreds of millions of users with decades-old codebases and dedicated platform teams gain little from a framework migration, and rewrites at that scale are risky and expensive. Next.js pays off most for teams that need server-rendered, SEO-friendly pages fast — which is why newer properties like Plex\u2019s marketing site and our ShowFox guide use it.'
   },
   {
-    question: 'Who built ShowFox?',
+    question: 'Which movie sites are confirmed to run on Next.js?',
     answer:
-      'ShowFox was designed and built by AT Tech Global, a web development and digital marketing agency with offices in Gurugram, India and Leicester, UK. It is our own sister project. Our full build case study walks through the architecture, SEO setup, and lessons learned.'
+      'In our test set, Plex is the confirmed example among the large sites. ShowFox, a movie and TV guide, is another confirmed Next.js build. Netflix\u2019s Tudum is widely reported to use Next.js, but we could not independently confirm it from its markup.'
   }
 ];
 
@@ -46,7 +46,7 @@ const findings = [
   { site: 'Reelgood / Trakt', observed: 'Cloudflare challenge pages served instead of site HTML', verdict: 'Unverifiable', verdictClass: 'cs_heading_color' },
   { site: 'Netflix Tudum', observed: 'React-rendered markup (react-helmet markers); Next.js widely reported but not confirmed from markup alone', verdict: 'React; Next.js unconfirmed', verdictClass: 'cs_heading_color' },
   { site: 'Plex', observed: '_next/static asset paths with the data-precedence="next" App Router signature', verdict: 'Next.js confirmed', verdictClass: 'cs_blue_color' },
-  { site: 'ShowFox (our build)', observed: 'Next.js App Router; server-rendered guide and genre pages', verdict: 'Next.js confirmed', verdictClass: 'cs_blue_color' }
+  { site: 'ShowFox', observed: 'Next.js App Router; server-rendered guide and genre pages', verdict: 'Next.js confirmed', verdictClass: 'cs_blue_color' }
 ];
 
 const NextjsStackCheck = () => {
@@ -104,15 +104,15 @@ const NextjsStackCheck = () => {
                   <h3 className="cs_sidebar_widget_title cs_fs_22 cs_mb_22">Recent Posts</h3>
                   <div className="cs_recent_post_wrapper">
                     <div className="cs_recent_post">
-                      <Link className="cs_recent_post_thumb cs_radius_10" href="/blog/building-showfox-movie-tv-guide" aria-label="How we built ShowFox">
-                      <Image src="/assets/img/casestudy_1.jpg" alt="How we built ShowFox" width={80} height={80}   />
+                      <Link className="cs_recent_post_thumb cs_radius_10" href="/blog/digital-marketing-agency-in-gurugram" aria-label="Digital marketing agency in Gurugram">
+                      <Image src="/assets/img/post_6.jpg" alt="Digital marketing agency in Gurugram" width={80} height={80}   />
                       </Link>
                       <div className="cs_recent_post_right">
                         <div className="cs_post_meta cs_fs_14 cs_blue_color cs_mb_9">
-                          <i className="fa-solid fa-calendar-alt"></i>December 14, 2026
+                          <i className="fa-solid fa-calendar-alt"></i>29 Jan, 2026
                         </div>
                         <h3 className="cs_fs_16 cs_bold mb-0">
-                          <Link href="/blog/building-showfox-movie-tv-guide" aria-label="How we built ShowFox">How We Built ShowFox (Case Study)</Link>
+                          <Link href="/blog/digital-marketing-agency-in-gurugram" aria-label="Digital marketing agency in Gurugram">Digital Marketing Agency in Gurugram</Link>
                         </h3>
                       </div>
                     </div>
@@ -151,7 +151,7 @@ const NextjsStackCheck = () => {
                       <Link href="/service/web-development" className="cs_tag_link cs_white_bg cs_radius_5">Web Development</Link>
                       <Link href="/service/seo" className="cs_tag_link cs_white_bg cs_radius_5">SEO</Link>
                       <Link href="/blog/website-development-cost-india-2026" className="cs_tag_link cs_white_bg cs_radius_5">Website Pricing</Link>
-                      <Link href="/blog/building-showfox-movie-tv-guide" className="cs_tag_link cs_white_bg cs_radius_5">Case Study</Link>
+                      <Link href="/blog/custom-website-vs-wordpress" className="cs_tag_link cs_white_bg cs_radius_5">WordPress vs Custom</Link>
                     </div>
                   </div>
                 </div>
@@ -176,7 +176,7 @@ const NextjsStackCheck = () => {
                 </div>
                 <h1>What Stack Do Movie Sites Really Run? We Checked IMDb, Rotten Tomatoes &amp; Co. for Next.js</h1>
 
-                <p className="lead">Ask the internet which famous movie sites run on Next.js and you will get confident answers — with no evidence. So we did the unfashionable thing: we fetched the homepages of ten well-known movie and TV sites and looked for the actual fingerprints (<code>__NEXT_DATA__</code> payloads, <code>_next/static</code> assets). The short version: the giants mostly do <strong>not</strong> run Next.js. Here is the full verified table, what it means, and the two Next.js examples we could actually confirm — including <a href="https://showfox.site/" target="_blank" rel="noopener" title="ShowFox — movie and TV show guides">ShowFox (showfox.site)</a>, our own sister project. Full disclosure: ShowFox is our build — see <Link href="/blog/building-showfox-movie-tv-guide">the complete case study</Link>.</p>
+                <p className="lead">Ask the internet which famous movie sites run on Next.js and you will get confident answers — with no evidence. So we did the unfashionable thing: we fetched the homepages of ten well-known movie and TV sites and looked for the actual fingerprints (<code>__NEXT_DATA__</code> payloads, <code>_next/static</code> assets). The short version: the giants mostly do <strong>not</strong> run Next.js. Here is the full verified table, what it means, and the two Next.js examples we could actually confirm — including <a href="https://showfox.site/" target="_blank" rel="noopener" title="ShowFox — movie and TV show guides">ShowFox (showfox.site)</a>, a movie and TV guide built on Next.js.</p>
 
                 <h2>How We Checked (Method)</h2>
                 <p>No guessing, no copying other listicles. For each site we requested the homepage HTML exactly as a first-time visitor&apos;s browser would receive it, then searched the markup for Next.js signatures: the <code>__NEXT_DATA__</code> hydration payload and <code>/_next/static/</code> asset paths (chunks, CSS with React 19&apos;s <code>data-precedence=&quot;next&quot;</code> marker). A framework that server-renders pages cannot hide these from its own HTML — their absence is meaningful evidence, not an absence of evidence. Sites that answered with bot challenges or empty responses are labelled unverifiable, not assigned a stack.</p>
@@ -207,7 +207,7 @@ const NextjsStackCheck = () => {
                 <p>This surprises founders, but it shouldn&apos;t. IMDb, Rotten Tomatoes, Metacritic, and TMDB serve enormous traffic on codebases built over a decade or more, maintained by dedicated platform teams. A framework migration at that scale buys them almost nothing — they already have server rendering, caching, and edge delivery tuned over years — while carrying real rewrite risk. Frameworks pay off when you need to <em>get</em> to server-rendered, SEO-friendly pages quickly. That is a new-build advantage, not an incumbency advantage, which is exactly why our <Link href="/blog/custom-website-vs-wordpress">custom development vs. WordPress comparison</Link> frames stack choice around the project&apos;s stage rather than its size.</p>
 
                 <h2>Where Next.js Actually Wins: Plex — and Our Own ShowFox</h2>
-                <p>The clearest confirmed Next.js deployment in our test set is Plex: its homepage ships <code>_next/static</code> chunks with the App Router CSS signature — server-rendered marketing and discovery pages on a modern React stack. The second confirmed example is smaller but instructive: ShowFox, the movie and TV guide we designed and built ourselves at AT Tech Global. Same pattern as Plex — Next.js App Router, server-rendered genre hubs and editorial guides, search-friendly HTML with no JavaScript required. The difference is speed and budget: a focused team ships this stack in weeks, not quarters. Our <Link href="/blog/building-showfox-movie-tv-guide">ShowFox build case study</Link> documents the architecture, the SEO setup, and what we would do differently — and you can judge the result directly on the <a href="https://showfox.site/" target="_blank" rel="noopener" title="ShowFox — movie and TV show guides">live ShowFox site</a>. Comparable custom content builds are covered in our <Link href="/blog/website-development-cost-india-2026">website development cost guide for India</Link>.</p>
+                <p>The clearest confirmed Next.js deployment in our test set is Plex: its homepage ships <code>_next/static</code> chunks with the App Router CSS signature — server-rendered marketing and discovery pages on a modern React stack. The second confirmed example is smaller but instructive: ShowFox, a movie and TV guide built on the same pattern — Next.js App Router, server-rendered genre hubs and editorial guides, search-friendly HTML with no JavaScript required. The difference is speed and budget: a focused team ships this stack in weeks, not quarters — and you can judge the result directly on the <a href="https://showfox.site/" target="_blank" rel="noopener" title="ShowFox — movie and TV show guides">live ShowFox site</a>. Comparable custom content builds are covered in our <Link href="/blog/website-development-cost-india-2026">website development cost guide for India</Link>.</p>
 
                 <h2>Takeaway for Founders Choosing a Stack</h2>
                 <p>Don&apos;t pick a stack because famous sites use it — as this check shows, the famous sites mostly use something else, for reasons that don&apos;t apply to you. Pick the stack that gets <em>your</em> pages rendered, fast, and crawlable on <em>your</em> timeline. For content and discovery sites, that is usually Next.js or a comparable server-rendering framework; for brochure sites, a CMS; for everything else, the comparison that matters is budget, timeline, and who maintains it. If you want that judgement call made by people who have shipped it — our <Link href="/contact">contact team</Link> responds with itemized estimates, and <Link href="/pricing">typical ranges are on our pricing page</Link>.</p>
@@ -235,7 +235,7 @@ const NextjsStackCheck = () => {
                   <div className="cs_tags_links cs_fs_14 cs_semibold cs_heading_color">
                     <Link href="/service/web-development" className="cs_tag_link cs_white_bg cs_radius_5">Web Development</Link>
                     <Link href="/service/seo" className="cs_tag_link cs_white_bg cs_radius_5">SEO</Link>
-                    <Link href="/blog/building-showfox-movie-tv-guide" className="cs_tag_link cs_white_bg cs_radius_5">Case Study</Link>
+                    <Link href="/blog/website-development-cost-india-2026" className="cs_tag_link cs_white_bg cs_radius_5">Website Pricing</Link>
                   </div>
                 </div>
               </article>
@@ -247,7 +247,7 @@ const NextjsStackCheck = () => {
                 <div className="cs_author_info">
                   <h3 className="cs_fs_24 cs_semibold cs_mb_2">AT Tech Global</h3>
                   <p className="cs_author_status cs_blue_color">Web Development Team, Gurugram</p>
-                  <p className="cs_author_desc mb-0">Full-service web development, mobile app, and digital marketing agency with offices in Gurugram, India and Leicester, UK. 421+ projects delivered across web, eCommerce, CRM, ERP, and mobile apps — including our own sister project, ShowFox.</p>
+                  <p className="cs_author_desc mb-0">Full-service web development, mobile app, and digital marketing agency with offices in Gurugram, India and Leicester, UK. 421+ projects delivered across web, eCommerce, CRM, ERP, and mobile apps.</p>
                 </div>
               </div>
             </div>
