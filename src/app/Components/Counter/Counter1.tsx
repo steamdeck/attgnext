@@ -8,7 +8,7 @@ const Counter1 = () => {
           <div className="col-lg-3 col-sm-6">
             <div className="cs_counter_wrapper cs_bg_gradient">
               <div className="cs_counter_number cs_fs_48 cs_bold cs_heading_color mb-0">
-                <span data-count-to="14" className="odometer"></span>14+
+                <span data-count-to="4" className="odometer"></span>4+
               </div>
               <p className="cs_counter_title cs_fs_18 mb-0">Years of Experience</p>
             </div>
@@ -16,7 +16,7 @@ const Counter1 = () => {
           <div className="col-lg-3 col-sm-6">
             <div className="cs_counter_wrapper">
               <div className="cs_counter_number cs_fs_48 cs_bold cs_heading_color mb-0">
-                <span data-count-to="389" className="odometer"></span>389+
+                <span data-count-to="14" className="odometer"></span>14+
               </div>
               <p className="cs_counter_title cs_fs_18 mb-0">Happy Customers</p>
             </div>
@@ -24,7 +24,7 @@ const Counter1 = () => {
           <div className="col-lg-3 col-sm-6">
             <div className="cs_counter_wrapper cs_bg_gradient">
               <div className="cs_counter_number cs_fs_48 cs_bold cs_heading_color mb-0">
-                <span data-count-to="421" className="odometer"></span>421+
+                <span data-count-to="21" className="odometer"></span>21+
               </div>
               <p className="cs_counter_title cs_fs_18 mb-0">Projects Delivered</p>
             </div>
@@ -32,7 +32,7 @@ const Counter1 = () => {
           <div className="col-lg-3 col-sm-6">
             <div className="cs_counter_wrapper">
               <div className="cs_counter_number cs_fs_48 cs_bold cs_heading_color mb-0">
-                <span data-count-to="49" className="odometer"></span>49+
+                <span data-count-to="28" className="odometer"></span>28+
               </div>
               <p className="cs_counter_title cs_fs_18 mb-0">Employees</p>
             </div>

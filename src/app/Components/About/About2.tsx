@@ -32,7 +32,7 @@ const About2 = () => {
                     <div className="row text-center">
                         <div className="col-lg-3 col-md-6 col-sm-6">
                             <div className="cs_stat_item">
-                                <h3 className="cs_fs_48 cs_white_color cs_mb_5 cs_bold">389+</h3>
+                                <h3 className="cs_fs_48 cs_white_color cs_mb_5 cs_bold">14+</h3>
                                 <p className="cs_white_color cs_fs_16 mb-0">Happy Clients</p>
                             </div>
                         </div>
@@ -44,14 +44,14 @@ const About2 = () => {
                         </div>
                         <div className="col-lg-3 col-md-6 col-sm-6">
                             <div className="cs_stat_item">
-                                <h3 className="cs_fs_48 cs_white_color cs_mb_5 cs_bold">5+</h3>
+                                <h3 className="cs_fs_48 cs_white_color cs_mb_5 cs_bold">4+</h3>
                                 <p className="cs_white_color cs_fs_16 mb-0">Years Experience</p>
                             </div>
                         </div>
                         <div className="col-lg-3 col-md-6 col-sm-6">
                             <div className="cs_stat_item">
-                                <h3 className="cs_fs_48 cs_white_color cs_mb_5 cs_bold">25+</h3>
-                                <p className="cs_white_color cs_fs_16 mb-0">Industries Served</p>
+                                <h3 className="cs_fs_48 cs_white_color cs_mb_5 cs_bold">21+</h3>
+                                <p className="cs_white_color cs_fs_16 mb-0">Projects Delivered</p>
                             </div>
                         </div>
                     </div>
@@ -185,7 +185,7 @@ const About2 = () => {
                                         <div className="cs_client_info_header cs_mb_1">
                                             <span className="cs_fs_20 cs_semibold">
                                                 <span itemProp="ratingValue">4.9</span>/5 Rating •
-                                                <span itemProp="reviewCount">389+</span> Reviews
+                                                <span itemProp="reviewCount">14</span> Reviews
                                             </span>
                                             <meta itemProp="bestRating" content="5" />
                                         </div>

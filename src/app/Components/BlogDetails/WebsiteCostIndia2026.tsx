@@ -176,7 +176,7 @@ const WebsiteCostIndia2026 = () => {
                 <p className="lead">How much does a website cost in India? In 2026, a small business website typically costs <strong>₹25,000–₹80,000</strong>, an eCommerce store costs <strong>₹60,000–₹3,00,000+</strong>, and a custom web application starts at <strong>₹1,50,000</strong>. Prices vary with design customization, page count, integrations, and whether you hire a freelancer or an agency. This guide breaks down real price ranges, the 7 factors that move quotes, and the hidden yearly charges most buyers miss.</p>
 
                 <h2>Website Cost in India: Quick Price Table (2026)</h2>
-                <p>The table below summarizes typical market ranges charged by professional agencies in Gurgaon and across India, based on our experience delivering <strong>421+ projects</strong> from our Gurugram and Leicester (UK) offices. Freelancer rates run 30–50% lower; enterprise vendors run higher.</p>
+                <p>The table below summarizes typical market ranges charged by professional agencies in Gurgaon and across India, based on our experience delivering <strong>21+ projects</strong> from our Gurugram and Leicester (UK) offices. Freelancer rates run 30–50% lower; enterprise vendors run higher.</p>
                 <div className="table-responsive cs_mb_33">
                   <table className="table table-bordered">
                     <thead>
@@ -309,7 +309,7 @@ const WebsiteCostIndia2026 = () => {
                   </svg>
                   The cheapest quote is rarely the cheapest website. A ₹20,000 site that needs rebuilding in a year costs more than a ₹60,000 site that runs for five.
                   <strong>AT Tech Global Team</strong>
-                  <small>421+ projects · Gurugram &amp; Leicester</small>
+                  <small>21+ projects · Gurugram &amp; Leicester</small>
                 </blockquote>
 
                 <h2>Frequently Asked Questions</h2>
@@ -338,7 +338,7 @@ const WebsiteCostIndia2026 = () => {
                 <div className="cs_author_info">
                   <h3 className="cs_fs_24 cs_semibold cs_mb_2">AT Tech Global</h3>
                   <p className="cs_author_status cs_blue_color">Web Development Team, Gurugram</p>
-                  <p className="cs_author_desc mb-0">Full-service web development, mobile app, and digital marketing agency with offices in Gurugram, India and Leicester, UK. 421+ projects delivered across web, eCommerce, CRM, ERP, and mobile apps.</p>
+                  <p className="cs_author_desc mb-0">Full-service web development, mobile app, and digital marketing agency with offices in Gurugram, India and Leicester, UK. 21+ projects delivered across web, eCommerce, CRM, ERP, and mobile apps.</p>
                 </div>
               </div>
             </div>

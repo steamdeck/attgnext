@@ -219,7 +219,7 @@ const NextjsStackCheck = () => {
                   </svg>
                   Most &ldquo;built with&rdquo; lists are copied, not checked. We checked — and published the negative results too. That&apos;s how we build: evidence first.
                   <strong>AT Tech Global Team</strong>
-                  <small>421+ projects · Gurugram &amp; Leicester</small>
+                  <small>21+ projects · Gurugram &amp; Leicester</small>
                 </blockquote>
 
                 <h2>Frequently Asked Questions</h2>
@@ -247,7 +247,7 @@ const NextjsStackCheck = () => {
                 <div className="cs_author_info">
                   <h3 className="cs_fs_24 cs_semibold cs_mb_2">AT Tech Global</h3>
                   <p className="cs_author_status cs_blue_color">Web Development Team, Gurugram</p>
-                  <p className="cs_author_desc mb-0">Full-service web development, mobile app, and digital marketing agency with offices in Gurugram, India and Leicester, UK. 421+ projects delivered across web, eCommerce, CRM, ERP, and mobile apps.</p>
+                  <p className="cs_author_desc mb-0">Full-service web development, mobile app, and digital marketing agency with offices in Gurugram, India and Leicester, UK. 21+ projects delivered across web, eCommerce, CRM, ERP, and mobile apps.</p>
                 </div>
               </div>
             </div>

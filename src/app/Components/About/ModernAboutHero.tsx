@@ -30,7 +30,7 @@ const ModernAboutHero = () => {
                             <div className="cs_hero_stats cs_mb_40 wow fadeInUp" data-wow-delay="0.3s">
                                 <div className="d-flex flex-wrap gap-4">
                                     <div className="cs_counter_wrapper cs_type_1">
-                                        <h3 className="cs_fs_36 cs_accent_color cs_bold mb-0">389+</h3>
+                                        <h3 className="cs_fs_36 cs_accent_color cs_bold mb-0">14+</h3>
                                         <p className="mb-0">Happy Clients</p>
                                     </div>
                                     <div className="cs_counter_wrapper cs_type_1">

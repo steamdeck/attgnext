@@ -41,10 +41,10 @@ const About1 = () => {
           <div className="col-lg-6">
             <div className="cs_about_thumbnail_wrapper wow fadeInUp">
               <div className="cs_about_thumbnail position-relative">
-                <Image src="/assets/img/0ac59dd4-e925-4b6b-b16a-b5b6a6170224.jpg" alt="AT Tech Global - 0ac59dd4 e925 4b6b b16a b5b6a6170224" width={260} height={353} />
+                <Image src="/assets/img/0ac59dd4-e925-4b6b-b16a-b5b6a6170224.jpg" alt="AT Tech Global team collaborating on a client project" width={384} height={704} style={{ height: 'auto' }} />
                 <div className="cs_project_infobox_wrapper">
                   <div className="cs_project_infobox cs_blue_bg">
-                    <h3 className="cs_fs_48 cs_white_color">421+</h3>
+                    <h3 className="cs_fs_48 cs_white_color">21+</h3>
                     <p className="cs_white_color mb-0">Projects Delivered</p>
                   </div>
                 </div>
@@ -53,7 +53,7 @@ const About1 = () => {
                 </div>
               </div>
               <div className="cs_about_thumbnail position-relative">
-                <Image src="/assets/img/13e7b2e9-d112-41d9-a700-109bf7f8ec1d.jpg" alt="AT Tech Global - 13e7b2e9 d112 41d9 a700 109bf7f8ec1d" width={269} height={453} />
+                <Image src="/assets/img/13e7b2e9-d112-41d9-a700-109bf7f8ec1d.jpg" alt="AT Tech Global digital marketing strategy session" width={448} height={576} style={{ height: 'auto' }} />
                 <div className="cs_about_shape_3 position-absolute">
                   <Image src="/assets/img/about_shape_1.svg" alt="" width={99} height={86} />
                 </div>
