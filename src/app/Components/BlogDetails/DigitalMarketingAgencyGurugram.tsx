@@ -37,7 +37,7 @@ const DigitalMarketingAgencyGurugram = () => {
                       </Link>
                       <div className="cs_recent_post_right">
                         <div className="cs_post_meta cs_fs_14 cs_blue_color cs_mb_9">
-                          <i className="fa-solid fa-calendar-alt"></i>{new Date().toLocaleDateString('en-US', { day: 'numeric', month: 'short', year: 'numeric' })}
+                          <i className="fa-solid fa-calendar-alt"></i>14 Feb, 2026
                         </div>
                         <h3 className="cs_fs_16 cs_bold mb-0">
                           <Link href="/blog/digital-marketing-agency-in-gurugram" aria-label="Click to read post">Digital Marketing Agency in Gurugram</Link>
@@ -93,7 +93,7 @@ const DigitalMarketingAgencyGurugram = () => {
                 <div className="cs_post_meta_wrapper cs_mb_4">
                   <div className="cs_post_meta">
                     <span className="cs_blue_color"><i className="bi bi-calendar-check-fill"></i></span>
-                    <span className="cs_heading_color">{new Date().toLocaleDateString('en-US', { day: 'numeric', month: 'long', year: 'numeric' })}</span>
+                    <span className="cs_heading_color">February 14, 2026</span>
                   </div>
                   <div className="cs_post_meta">
                     <span className="cs_blue_color"><i className="bi bi-person-fill"></i></span>
