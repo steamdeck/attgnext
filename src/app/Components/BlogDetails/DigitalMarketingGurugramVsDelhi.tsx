@@ -61,8 +61,8 @@ const DigitalMarketingGurugramVsDelhi = () => {
       name: 'AT Tech Global',
       logo: { '@type': 'ImageObject', url: 'https://www.attechglobal.com/assets/img/logo-3.png' }
     },
-    datePublished: '2026-12-23',
-    dateModified: '2026-12-23',
+    datePublished: '2026-12-23T17:33:29+05:30',
+    dateModified: '2026-12-23T17:33:29+05:30',
     mainEntityOfPage: `https://www.attechglobal.com${SLUG}`
   };
 
@@ -162,7 +162,7 @@ const DigitalMarketingGurugramVsDelhi = () => {
               <div className="cs_post_meta_wrapper cs_mb_4">
                 <div className="cs_post_meta">
                   <span className="cs_blue_color"><i className="bi bi-calendar-check-fill"></i></span>
-                  <span className="cs_heading_color">December 23, 2026 · Last updated: December 2026</span>
+                  <span className="cs_heading_color">December 23, 2026 · 5:33 PM IST · Last updated: December 23, 2026</span>
                 </div>
                 <div className="cs_post_meta">
                   <span className="cs_blue_color"><i className="bi bi-person-fill"></i></span>
