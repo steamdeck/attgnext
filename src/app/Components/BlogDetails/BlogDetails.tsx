@@ -89,7 +89,7 @@ const BlogDetails = () => {
             </aside>
             <div className="col-xl-8 col-lg-7">
               <div className="cs_post_details">
-                <Image src="/assets/img/post_banner.jpg"alt="img" width={754} height={495}   />
+                <Image src="/assets/img/blog-pexels/team-meeting.jpg" alt="Benefits of IT services for small businesses - team meeting (Pexels photo)" width={754} height={495}   />
                 <div className="cs_post_meta_wrapper cs_mb_4">
                   <div className="cs_post_meta">
                     <span className="cs_blue_color"><i className="bi bi-calendar-check-fill"></i></span>
@@ -115,10 +115,10 @@ const BlogDetails = () => {
                 <p>Managed IT services providers offer access to a team of IT experts with specialized knowledge and experience in a wide range of IT solutions and technologies. This enables small businesses to leverage the expertise of the managed IT services provider to develop and implement the best IT solutions for their unique needs. It also ensures that small businesses are always up-to-date with the latest IT trends and technologies. hey proactively monitor IT systems and networks, identifying and resolving issues before they cause disruptions. They also provide regular maintenance and updates, ensuring that IT infrastructure is running at peak performance. This enables small businesses to focus on their </p>
                 <div className="row cs_row_gap_30 cs_gap_y_30 cs_mb_33">
                   <div className="col-md-6 wow fadeInLeft">
-                    <Image src="/assets/img/post_gallery_1.jpg" alt="AT Tech Global - post gallery 1" width={362} height={342} className="w-100 h-100 cs_radius_15"   />
+                    <Image src="/assets/img/blog-pexels/dev-laptop.jpg" alt="IT services for small businesses - developer working on a laptop (Pexels photo)" width={362} height={342} className="w-100 h-100 cs_radius_15"   />
                   </div>
                   <div className="col-md-6 wow fadeInRight">
-                    <Image src="/assets/img/post_gallery_2.jpg" alt="AT Tech Global - post gallery 2" width={362} height={342} className="w-100 h-100 cs_radius_15"   />
+                    <Image src="/assets/img/blog-pexels/seo-analytics.jpg" alt="Managed IT services - reviewing analytics on a laptop (Pexels photo)" width={362} height={342} className="w-100 h-100 cs_radius_15"   />
                   </div>
                 </div>
                 <p>Quickly build covalent data after turnkey content. Distinctively reconceptualize customized growth strategies via prospective potentialities. Professionally pursue cutting-edge web-readiness vis-a-vis just in time infrastructures. Conveniently target client-based systems with turnkey sources.</p>

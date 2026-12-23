@@ -33,7 +33,7 @@ const GurgaonDigitalMarketingStrategy = () => {
                   <div className="cs_recent_post_wrapper">
                     <div className="cs_recent_post">
                       <Link className="cs_recent_post_thumb cs_radius_10" href="/blog/gurgaon-digital-marketing-sprouting-new-strategy" aria-label="Click to read post">
-                      <Image src="https://i.ibb.co/B5JBLqQv/Gurgaon-Digital-Marketing-Sprouting-in-New-Strategy.jpg" alt="Gurgaon Digital Marketing Sprouting in New Strategy." title="Gurgaon Digital Marketing Sprouting in New Strategy." width={80} height={80}   />
+                      <Image src="/assets/img/blog-pexels/agency-office.jpg" alt="Gurgaon digital marketing strategy" title="Gurugram digital marketing strategy" width={80} height={80}   />
                       </Link>
                       <div className="cs_recent_post_right">
                         <div className="cs_post_meta cs_fs_14 cs_blue_color cs_mb_9">
@@ -63,7 +63,7 @@ const GurgaonDigitalMarketingStrategy = () => {
             </aside>
             <div className="col-xl-8 col-lg-7">
               <div className="cs_post_details">
-                <Image src="https://i.ibb.co/B5JBLqQv/Gurgaon-Digital-Marketing-Sprouting-in-New-Strategy.jpg" alt="Gurgaon Digital Marketing Sprouting in New Strategy." title="Gurgaon Digital Marketing Sprouting in New Strategy." width={754} height={495}   />
+                <Image src="/assets/img/blog-pexels/agency-office.jpg" alt="Gurgaon digital marketing strategy - agency team at work in Gurugram (Pexels photo)" title="Gurugram digital marketing strategy" width={754} height={495}   />
                 <div className="cs_post_meta_wrapper cs_mb_4">
                   <div className="cs_post_meta">
                     <span className="cs_blue_color"><i className="bi bi-calendar-check-fill"></i></span>

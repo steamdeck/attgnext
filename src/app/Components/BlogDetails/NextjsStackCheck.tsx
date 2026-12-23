@@ -56,7 +56,7 @@ const NextjsStackCheck = () => {
       headline: 'What Stack Do Movie Sites Really Run? We Checked IMDb, Rotten Tomatoes & Co. for Next.js',
       description:
         'We fetched the homepages of IMDb, Rotten Tomatoes, Letterboxd, Metacritic, TMDB, JustWatch, Tudum, Plex and more to check which actually run on Next.js. Verified findings table, why giants skip frameworks, and where Next.js really wins.',
-      image: 'https://www.attechglobal.com/assets/img/casestudy_2.jpg',
+      image: 'https://www.attechglobal.com/assets/img/blog-pexels/cinema-audience.jpg',
       author: { '@type': 'Organization', name: 'AT Tech Global', url: 'https://www.attechglobal.com' },
       publisher: {
         '@type': 'Organization',
@@ -159,7 +159,7 @@ const NextjsStackCheck = () => {
             </aside>
             <div className="col-xl-8 col-lg-7">
               <article className="cs_post_details">
-                <Image src="/assets/img/casestudy_2.jpg" alt="Stack check - which famous movie and TV sites actually run on Next.js, verified from their HTML" width={832} height={448}   />
+                <Image src="/assets/img/blog-pexels/cinema-audience.jpg" alt="Movie sites and Next.js - audiences watching a film on the big screen (Pexels photo)" width={832} height={516}   />
                 <div className="cs_post_meta_wrapper cs_mb_4">
                   <div className="cs_post_meta">
                     <span className="cs_blue_color"><i className="bi bi-calendar-check-fill"></i></span>
@@ -203,6 +203,7 @@ const NextjsStackCheck = () => {
                   </table>
                 </div>
 
+                <Image src="/assets/img/blog-pexels/cinema-seats.jpg" alt="Rows of seats in a movie theatre - where big media sites serve audiences at scale (Pexels photo)" width={832} height={516} className="w-100 cs_mb_33"   />
                 <h2>Why the Giants Skip Frameworks Like Next.js</h2>
                 <p>This surprises founders, but it shouldn&apos;t. IMDb, Rotten Tomatoes, Metacritic, and TMDB serve enormous traffic on codebases built over a decade or more, maintained by dedicated platform teams. A framework migration at that scale buys them almost nothing - they already have server rendering, caching, and edge delivery tuned over years - while carrying real rewrite risk. Frameworks pay off when you need to <em>get</em> to server-rendered, SEO-friendly pages quickly. That is a new-build advantage, not an incumbency advantage, which is exactly why our <Link href="/blog/custom-website-vs-wordpress">custom development vs. WordPress comparison</Link> frames stack choice around the project&apos;s stage rather than its size.</p>
 

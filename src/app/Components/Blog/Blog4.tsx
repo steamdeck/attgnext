@@ -5,17 +5,17 @@ import React from 'react';
 const Blog4 = () => {
 
     const chooseContent = [
-        {img:'/assets/img/post_10.jpg', title:'Digital Marketing Agency in Gurugram vs Delhi: An Honest 2026 Comparison', content:'Digital Marketing', link:'/blog/digital-marketing-agency-gurugram-vs-delhi', date:'23', month:'Dec'},
-        {img:'/assets/img/casestudy_2.jpg', title:'What Stack Do Movie Sites Really Run? We Checked IMDb, Rotten Tomatoes & Co. for Next.js', content:'Web Development', link:'/blog/movie-review-sites-nextjs-stack-check', date:'14', month:'Dec'},
-        {img:'/assets/img/custom-website-vs-wordpress-cost-2026.jpg', title:'Custom Website vs WordPress (2026): Which Is Cheaper in the Long Run?', content:'Web Development', link:'/blog/custom-website-vs-wordpress', date:'25', month:'Nov'},
-        {img:'/assets/img/website-development-cost-india-2026.jpg', title:'Website Development Cost in India (2026): Gurgaon Price Guide', content:'Web Development', link:'/blog/website-development-cost-india-2026', date:'23', month:'Nov'},
-        {img:'https://i.ibb.co/B5JBLqQv/Gurgaon-Digital-Marketing-Sprouting-in-New-Strategy.jpg', title:'Gurgaon Digital Marketing Sprouting in New Strategy.', content:'Digital Marketing', link:'/blog/gurgaon-digital-marketing-sprouting-new-strategy', date:'14', month:'Feb'},
-        {img:'/assets/img/post_6.jpg', title:'Digital Marketing Agency in Gurugram: Your Gateway to Business Growth', content:'Digital Marketing', link:'/blog/digital-marketing-agency-in-gurugram', date:'14', month:'Feb'},
-        {img:'/assets/img/post_7.jpg', title:'Unlocking Potential Through Technology', content:'Marketing', link:'/blog/blog-details', date:'14', month:'Dec'},
-        {img:'/assets/img/post_8.jpg', title:'Simplify Streamline Succeed IT Solutions', content:'Technology', link:'/blog/blog-details', date:'13', month:'Dec'},
-        {img:'/assets/img/post_9.jpg', title:'Supervisor Disapproved of Latest Work.', content:'Security', link:'/blog/blog-details', date:'12', month:'Dec'},
-        {img:'/assets/img/post_10.jpg', title:'Unlocking Potential Through Technology', content:'Security', link:'/blog/blog-details', date:'11', month:'Dec'},
-        {img:'/assets/img/post_11.jpg', title:'Simplify Streamline Succeed IT Solutions', content:'Security', link:'/blog/blog-details', date:'10', month:'Dec'},
+        {img:'/assets/img/blog-pexels/comparison-hero.jpg', title:'Digital Marketing Agency in Gurugram vs Delhi: An Honest 2026 Comparison', content:'Digital Marketing', link:'/blog/digital-marketing-agency-gurugram-vs-delhi', date:'23', month:'Dec'},
+        {img:'/assets/img/blog-pexels/cinema-audience.jpg', title:'What Stack Do Movie Sites Really Run? We Checked IMDb, Rotten Tomatoes & Co. for Next.js', content:'Web Development', link:'/blog/movie-review-sites-nextjs-stack-check', date:'14', month:'Dec'},
+        {img:'/assets/img/blog-pexels/wordpress-desk.jpg', title:'Custom Website vs WordPress (2026): Which Is Cheaper in the Long Run?', content:'Web Development', link:'/blog/custom-website-vs-wordpress', date:'25', month:'Nov'},
+        {img:'/assets/img/blog-pexels/dev-laptop.jpg', title:'Website Development Cost in India (2026): Gurgaon Price Guide', content:'Web Development', link:'/blog/website-development-cost-india-2026', date:'23', month:'Nov'},
+        {img:'/assets/img/blog-pexels/agency-office.jpg', title:'Gurgaon Digital Marketing Sprouting in New Strategy.', content:'Digital Marketing', link:'/blog/gurgaon-digital-marketing-sprouting-new-strategy', date:'14', month:'Feb'},
+        {img:'/assets/img/blog-pexels/team-meeting.jpg', title:'Digital Marketing Agency in Gurugram: Your Gateway to Business Growth', content:'Digital Marketing', link:'/blog/digital-marketing-agency-in-gurugram', date:'14', month:'Feb'},
+        {img:'/assets/img/blog-pexels/seo-analytics.jpg', title:'Unlocking Potential Through Technology', content:'Marketing', link:'/blog/blog-details', date:'14', month:'Dec'},
+        {img:'/assets/img/blog-pexels/dev-code.jpg', title:'Simplify Streamline Succeed IT Solutions', content:'Technology', link:'/blog/blog-details', date:'13', month:'Dec'},
+        {img:'/assets/img/blog-pexels/ecommerce-phone.jpg', title:'Supervisor Disapproved of Latest Work.', content:'Security', link:'/blog/blog-details', date:'12', month:'Dec'},
+        {img:'/assets/img/blog-pexels/cinema-seats.jpg', title:'Unlocking Potential Through Technology', content:'Security', link:'/blog/blog-details', date:'11', month:'Dec'},
+        {img:'/assets/img/blog-pexels/comparison-hero.jpg', title:'Simplify Streamline Succeed IT Solutions', content:'Security', link:'/blog/blog-details', date:'10', month:'Dec'},
       ];
 
     return (

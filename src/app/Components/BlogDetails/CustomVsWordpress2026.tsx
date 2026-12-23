@@ -56,7 +56,7 @@ const CustomVsWordpress2026 = () => {
       headline: 'Custom Website vs WordPress in India (2026): Cost, SEO & Which to Choose',
       description:
         'Custom website vs WordPress: upfront cost, 3-year ownership math, SEO, speed, security and scalability compared - plus when each wins and how to decide.',
-      image: 'https://www.attechglobal.com/assets/img/custom-website-vs-wordpress-cost-2026.jpg',
+      image: 'https://www.attechglobal.com/assets/img/blog-pexels/wordpress-desk.jpg',
       author: { '@type': 'Organization', name: 'AT Tech Global', url: 'https://www.attechglobal.com' },
       publisher: {
         '@type': 'Organization',
@@ -160,7 +160,7 @@ const CustomVsWordpress2026 = () => {
             </aside>
             <div className="col-xl-8 col-lg-7">
               <article className="cs_post_details">
-                <Image src="/assets/img/custom-website-vs-wordpress-cost-2026.jpg" alt="Custom website vs WordPress comparison 2026 - cost, SEO, speed and ownership" width={832} height={448}   />
+                <Image src="/assets/img/blog-pexels/wordpress-desk.jpg" alt="Custom website vs WordPress 2026 - website builder workspace with laptop on a desk (Pexels photo)" width={832} height={554}   />
                 <div className="cs_post_meta_wrapper cs_mb_4">
                   <div className="cs_post_meta">
                     <span className="cs_blue_color"><i className="bi bi-calendar-check-fill"></i></span>
@@ -247,12 +247,13 @@ const CustomVsWordpress2026 = () => {
 
                 <div className="row cs_row_gap_30 cs_gap_y_30 cs_mb_33">
                   <div className="col-md-6 wow fadeInLeft">
-                    <Image src="/assets/img/post_10.jpg" alt="WordPress website development in India - CMS website project example" width={362} height={342} className="w-100 h-100 cs_radius_15"   />
+                    <Image src="/assets/img/blog-pexels/wordpress-desk.jpg" alt="WordPress website development in India - CMS website workspace on a desk (Pexels photo)" width={362} height={342} className="w-100 h-100 cs_radius_15"   />
                   </div>
                   <div className="col-md-6 wow fadeInRight">
                     <Image src="/assets/img/post_11.jpg" alt="Custom website development in India - hand-coded website project example" width={362} height={342} className="w-100 h-100 cs_radius_15"   />
                   </div>
                 </div>
+                <Image src="/assets/img/blog-pexels/dev-code.jpg" alt="Hand-coded custom website development - viewed in a code editor on a laptop (Pexels photo)" width={832} height={554} className="w-100 cs_mb_33"   />
                 <h2>Can You Start on WordPress and Migrate Later?</h2>
                 <p>Absolutely - and it is a legitimate strategy. Many businesses validate demand on WordPress, then rebuild custom at the 2–3 year mark when traffic or workflow complexity justifies it. Content exports cleanly, URLs are preserved with 301 redirects, and rankings survive if the migration is handled properly. The only real cost is paying for a second build, so keep the first one lean if migration is likely.</p>
 

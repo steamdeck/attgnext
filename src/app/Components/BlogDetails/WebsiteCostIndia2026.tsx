@@ -52,7 +52,7 @@ const WebsiteCostIndia2026 = () => {
       headline: 'Website Development Cost in India (2026): Gurgaon Price Guide by Project Type',
       description:
         'How much does a website cost in India in 2026? Business websites ₹25,000–₹80,000, eCommerce ₹60,000–₹3,00,000+. Full cost breakdown by type, cost drivers, and hidden charges.',
-      image: 'https://www.attechglobal.com/assets/img/website-development-cost-india-2026.jpg',
+      image: 'https://www.attechglobal.com/assets/img/blog-pexels/dev-laptop.jpg',
       author: { '@type': 'Organization', name: 'AT Tech Global', url: 'https://www.attechglobal.com' },
       publisher: {
         '@type': 'Organization',
@@ -156,7 +156,7 @@ const WebsiteCostIndia2026 = () => {
             </aside>
             <div className="col-xl-8 col-lg-7">
               <article className="cs_post_details">
-                <Image src="/assets/img/website-development-cost-india-2026.jpg" alt="Website development cost in India 2026 - price guide by website type" width={832} height={448}   />
+                <Image src="/assets/img/blog-pexels/dev-laptop.jpg" alt="Website development cost in India 2026 - developer building a website on a laptop (Pexels photo)" width={832} height={554}   />
                 <div className="cs_post_meta_wrapper cs_mb_4">
                   <div className="cs_post_meta">
                     <span className="cs_blue_color"><i className="bi bi-calendar-check-fill"></i></span>
@@ -239,6 +239,7 @@ const WebsiteCostIndia2026 = () => {
                     <Image src="/assets/img/card_5.jpg" alt="eCommerce website development cost in India - online store example" width={362} height={342} className="w-100 h-100 cs_radius_15"   />
                   </div>
                 </div>
+                <Image src="/assets/img/blog-pexels/ecommerce-phone.jpg" alt="eCommerce website cost in India - customer buying from an online store on a phone (Pexels photo)" width={832} height={554} className="w-100 cs_mb_33"   />
                 <h2>Hidden and Ongoing Costs Most Buyers Miss</h2>
                 <p>Beyond the build quote, budget for yearly recurring charges: domain renewal (₹800–₹2,000/year), business hosting (₹5,000–₹25,000/year depending on traffic), SSL (often free with good hosting, up to ₹8,000/year for EV certificates), premium plugin licenses, and an annual maintenance contract (₹2,000–₹15,000/month) covering updates, backups, uptime monitoring, and small content changes. A site without maintenance typically needs a paid rebuild within 2–3 years - the AMC is the cheaper option.</p>
 
