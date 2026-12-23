@@ -27,7 +27,6 @@ const Footer1 = () => {
               <div className="cs_text_widget">
                 <Image src="/assets/img/Untitled_design-removebg-preview.png" className="cs_mb_30 wow zoomIn" alt="img" width={110} height={38}   />
                 <p className="cs_mb_37">AT Tech Global delivers digital solutions in web, app development, and marketing.</p>
-                <p className="cs_mb_37">Our sister project: <a href="https://showfox.site/" target="_blank" rel="noopener" title="ShowFox — movie and TV show guides">ShowFox</a> — guides to movies &amp; TV shows.</p>
               </div>
               <div className="cs_social_btns cs_style_1">
                 <a href="https://www.facebook.com/attechglobal" target="_blank" rel="noopener noreferrer" aria-label="Facebook" className="cs_center cs_radius_50">
