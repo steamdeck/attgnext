@@ -1,6 +1,6 @@
 # AT Tech Global
 
-> Full-service web development, mobile app & digital marketing agency with offices in Gurugram, India and Leicester, UK. 421+ projects delivered.
+> Full-service web development, mobile app & digital marketing agency with offices in Gurugram, India and Leicester, UK. 21+ projects delivered.
 
 ## What we do
 - Web development: business websites, portals, custom web apps (Next.js/React/Node)
@@ -19,6 +19,7 @@ Startups, SMEs and enterprises across India, the UK and worldwide. Fixed written
 - SEO: https://www.attechglobal.com/service/seo
 - Pricing guide (2026, India): https://www.attechglobal.com/blog/website-development-cost-india-2026
 - Custom vs WordPress (2026): https://www.attechglobal.com/blog/custom-website-vs-wordpress
+- Digital marketing agency Gurugram vs Delhi (2026): https://www.attechglobal.com/blog/digital-marketing-agency-gurugram-vs-delhi
 - Pricing: https://www.attechglobal.com/pricing
 - FAQ: https://www.attechglobal.com/faq
 - Contact: https://www.attechglobal.com/contact
