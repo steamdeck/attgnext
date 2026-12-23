@@ -232,7 +232,7 @@ const SMMContent = () => {
                 </p>
                 <h2 className="cs_fs_48 cs_mb_30">Why Social Media Marketing Matters</h2>
                 <p className="cs_fs_18 cs_mb_30">
-                  Social media marketing is no longer optional—it&apos;s essential for business growth. Here&apos;s how 
+                  Social media marketing is no longer optional-it&apos;s essential for business growth. Here&apos;s how 
                   our services can transform your business:
                 </p>
               </div>

@@ -7,7 +7,7 @@ const ModernWhyChooseUs = () => {
         {
             icon: 'bi-rocket-takeoff',
             title: 'Proven Track Record',
-            description: 'Over 500 businesses transformed with measurable results. We don\'t just promise success—we deliver it with data to back it up.',
+            description: 'Over 500 businesses transformed with measurable results. We don\'t just promise success-we deliver it with data to back it up.',
             highlight: '500+ Success Stories'
         },
         {
@@ -31,13 +31,13 @@ const ModernWhyChooseUs = () => {
         {
             icon: 'bi-gear-wide-connected',
             title: 'Full-Service Agency',
-            description: 'From strategy to execution, we handle everything. One partner for all your digital needs—SEO, PPC, social, content, and more.',
+            description: 'From strategy to execution, we handle everything. One partner for all your digital needs-SEO, PPC, social, content, and more.',
             highlight: 'One-Stop Solution'
         },
         {
             icon: 'bi-people-fill',
             title: 'Dedicated Support',
-            description: 'Your success manager is always available. We\'re not just a vendor—we\'re your strategic partner invested in your growth.',
+            description: 'Your success manager is always available. We\'re not just a vendor-we\'re your strategic partner invested in your growth.',
             highlight: 'Personalized Service'
         }
     ];

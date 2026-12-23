@@ -14,7 +14,7 @@ const faqs = [
   {
     question: 'Is a Gurugram agency better than a Delhi agency?',
     answer:
-      'Neither city is universally better — fit depends on your budget, niche and how much face-to-face collaboration you want. Gurugram agencies typically cost less than comparable Delhi agencies because office rents are lower, while the largest Delhi agencies may offer deeper specialisation. The comparison table in this guide scores both honestly, including where Delhi firms win.'
+      'Neither city is universally better - fit depends on your budget, niche and how much face-to-face collaboration you want. Gurugram agencies typically cost less than comparable Delhi agencies because office rents are lower, while the largest Delhi agencies may offer deeper specialisation. The comparison table in this guide scores both honestly, including where Delhi firms win.'
   },
   {
     question: 'How much does a digital marketing agency in Gurugram charge?',
@@ -34,17 +34,17 @@ const faqs = [
   {
     question: 'Do I need a physical office visit, or is remote fine?',
     answer:
-      'Remote works for most work — audits, keyword research, campaign setup, reporting and optimisation are all desk-based. In-person meetings help at kickoff, during strategy resets and when creative production (photo/video shoots) is involved. Our Palam Vihar office is open for client meetings, and Dwarka clients can reach us within about 45-60 minutes by road.'
+      'Remote works for most work - audits, keyword research, campaign setup, reporting and optimisation are all desk-based. In-person meetings help at kickoff, during strategy resets and when creative production (photo/video shoots) is involved. Our Palam Vihar office is open for client meetings, and Dwarka clients can reach us within about 45-60 minutes by road.'
   }
 ];
 
 const scoreRows = [
-  { label: 'Monthly cost for equivalent scope', atg: 'Lower — published ranges, fixed written quote', gurgaon: 'Lower than central Delhi on average', delhi: 'Higher — premium rents priced in' },
+  { label: 'Monthly cost for equivalent scope', atg: 'Lower - published ranges, fixed written quote', gurgaon: 'Lower than central Delhi on average', delhi: 'Higher - premium rents priced in' },
   { label: 'Access to senior specialists', atg: 'Named team, no layers', gurgaon: 'Good mid-market bench', delhi: 'Deepest specialist benches' },
   { label: 'Face-to-face collaboration', atg: 'Palam Vihar office, walk-ins welcome', gurgaon: 'Easy for Gurugram clients', delhi: 'Easy for Delhi clients only' },
-  { label: 'Serving Dwarka / West Delhi clients', atg: 'Yes — ~15-20 km, same-day meetings', gurgaon: 'Common', delhi: 'Native advantage' },
+  { label: 'Serving Dwarka / West Delhi clients', atg: 'Yes - ~15-20 km, same-day meetings', gurgaon: 'Common', delhi: 'Native advantage' },
   { label: 'Large-enterprise programmes', atg: 'SME-focused', gurgaon: 'Mixed', delhi: 'Strongest for big accounts' },
-  { label: 'Lock-in & account ownership', atg: 'Client owns accounts & assets', gurgaon: 'Varies — check contract', delhi: 'Varies — check contract' }
+  { label: 'Lock-in & account ownership', atg: 'Client owns accounts & assets', gurgaon: 'Varies - check contract', delhi: 'Varies - check contract' }
 ];
 
 const DigitalMarketingGurugramVsDelhi = () => {
@@ -53,7 +53,7 @@ const DigitalMarketingGurugramVsDelhi = () => {
     '@type': 'BlogPosting',
     headline: 'Digital Marketing Agency in Gurugram vs Delhi: Honest 2026 Comparison',
     description:
-      'A digital marketing agency in Gurugram (Palam Vihar) compared honestly with Delhi agencies on cost, seniority, local access and who should choose what — with published retainer ranges and a hiring checklist.',
+      'A digital marketing agency in Gurugram (Palam Vihar) compared honestly with Delhi agencies on cost, seniority, local access and who should choose what - with published retainer ranges and a hiring checklist.',
     image: 'https://www.attechglobal.com/assets/img/post_10.jpg',
     author: { '@type': 'Organization', name: 'AT Tech Global', url: 'https://www.attechglobal.com' },
     publisher: {
@@ -158,7 +158,7 @@ const DigitalMarketingGurugramVsDelhi = () => {
           </aside>
           <div className="col-xl-8 col-lg-7">
             <article className="cs_post_details">
-              <Image src="/assets/img/post_10.jpg" alt="Digital marketing agency in Gurugram vs Delhi — Palam Vihar office serving Gurugram, Dwarka and NCR clients" width={832} height={504}   />
+              <Image src="/assets/img/post_10.jpg" alt="Digital marketing agency in Gurugram vs Delhi - Palam Vihar office serving Gurugram, Dwarka and NCR clients" width={832} height={504}   />
               <div className="cs_post_meta_wrapper cs_mb_4">
                 <div className="cs_post_meta">
                   <span className="cs_blue_color"><i className="bi bi-calendar-check-fill"></i></span>
@@ -175,10 +175,10 @@ const DigitalMarketingGurugramVsDelhi = () => {
               </div>
               <h1>Digital Marketing Agency in Gurugram vs Delhi: An Honest 2026 Comparison</h1>
 
-              <p className="lead">If you are shortlisting a <strong>digital marketing agency in Gurugram</strong> — or weighing one against agencies in Delhi — the honest answer is that the city matters less than the contract. Gurugram agencies usually cost less for the same scope because rents are lower, while Delhi&apos;s largest firms offer deeper specialist benches for big programmes. Below we compare both fairly, publish our own retainer ranges so you can judge value, and give you a five-point checklist to test any agency — including ours — before you sign.</p>
+              <p className="lead">If you are shortlisting a <strong>digital marketing agency in Gurugram</strong> - or weighing one against agencies in Delhi - the honest answer is that the city matters less than the contract. Gurugram agencies usually cost less for the same scope because rents are lower, while Delhi&apos;s largest firms offer deeper specialist benches for big programmes. Below we compare both fairly, publish our own retainer ranges so you can judge value, and give you a five-point checklist to test any agency - including ours - before you sign.</p>
 
               <h2>Quick Answer: Which Should You Choose?</h2>
-              <p>Choose a <strong>Gurugram (or Palam Vihar) based digital marketing agency</strong> if you are an SME or startup that wants senior attention, transparent fixed pricing and easy face-to-face meetings across Gurugram, Dwarka and West Delhi. Choose a <strong>large Delhi agency</strong> if you need enterprise-scale teams — dedicated creative studios, large media budgets and multi-city rollouts — and have the retainer to match. For most growing businesses in NCR, a focused agency with a written scope and verifiable reporting beats a famous name with layers of account managers.</p>
+              <p>Choose a <strong>Gurugram (or Palam Vihar) based digital marketing agency</strong> if you are an SME or startup that wants senior attention, transparent fixed pricing and easy face-to-face meetings across Gurugram, Dwarka and West Delhi. Choose a <strong>large Delhi agency</strong> if you need enterprise-scale teams - dedicated creative studios, large media budgets and multi-city rollouts - and have the retainer to match. For most growing businesses in NCR, a focused agency with a written scope and verifiable reporting beats a famous name with layers of account managers.</p>
 
               <h2>Gurugram vs Delhi Agencies: Side-by-Side</h2>
               <div className="table-responsive cs_mb_33">
@@ -203,40 +203,40 @@ const DigitalMarketingGurugramVsDelhi = () => {
                   </tbody>
                 </table>
               </div>
-              <p>We include our own column so you can verify the claims on this page against a real, visitable office — and we mark where Delhi firms legitimately win (enterprise programmes, specialist depth). A comparison that only flatters its author is advertising, not guidance.</p>
+              <p>We include our own column so you can verify the claims on this page against a real, visitable office - and we mark where Delhi firms legitimately win (enterprise programmes, specialist depth). A comparison that only flatters its author is advertising, not guidance.</p>
 
               <h2>What a Digital Marketing Agency in Gurugram Actually Charges</h2>
-              <p>Prices vary with scope, but secrecy helps no one. Our published 2026 ranges — reviewed November 2026 and mirrored in our <Link href="/pricing">pricing guide</Link> — are:</p>
+              <p>Prices vary with scope, but secrecy helps no one. Our published 2026 ranges - reviewed November 2026 and mirrored in our <Link href="/pricing">pricing guide</Link> - are:</p>
               <ul>
                 <li><strong>SEO:</strong> Rs 20,000–60,000/month depending on market size, page count and competition.</li>
                 <li><strong>PPC management:</strong> Rs 15,000–50,000/month plus ad spend, which always stays in your own ad account.</li>
                 <li><strong>Social media marketing:</strong> Rs 15,000–45,000/month for strategy, content and community management.</li>
               </ul>
-              <p>Every engagement starts with a fixed written quote in INR or GBP, so there are no surprise invoices mid-retainer. Delhi&apos;s larger agencies typically sit at or above the top of these bands for equivalent scope, reflecting central-Delhi rents and bigger overheads — which may be exactly what an enterprise programme needs, but is rarely necessary for an SME lead pipeline. If you are also budgeting a website rebuild alongside marketing, our <Link href="/blog/website-development-cost-india-2026">website development cost guide for India (2026)</Link> itemises typical ranges, and our <Link href="/blog/custom-website-vs-wordpress">custom website vs WordPress comparison</Link> helps you avoid paying twice for the same platform decision.</p>
+              <p>Every engagement starts with a fixed written quote in INR or GBP, so there are no surprise invoices mid-retainer. Delhi&apos;s larger agencies typically sit at or above the top of these bands for equivalent scope, reflecting central-Delhi rents and bigger overheads - which may be exactly what an enterprise programme needs, but is rarely necessary for an SME lead pipeline. If you are also budgeting a website rebuild alongside marketing, our <Link href="/blog/website-development-cost-india-2026">website development cost guide for India (2026)</Link> itemises typical ranges, and our <Link href="/blog/custom-website-vs-wordpress">custom website vs WordPress comparison</Link> helps you avoid paying twice for the same platform decision.</p>
 
               <h2>Why Location Still Matters: Palam Vihar, Gurugram and Dwarka</h2>
-              <p>Most marketing work — audits, keyword research, campaign builds, reporting — is desk-based and location-agnostic. Location matters for three things: kickoff and strategy meetings, creative production days (photo/video shoots), and the simple trust that comes from being able to walk into an office. Our office at <strong>Tower A, Ansal Corporate Plaza, G-53, Carterpuri Road, Palam Vihar, Gurugram, Haryana 122017</strong> puts us within about 15–20 km of <strong>Dwarka</strong> and 45–60 minutes by road, so Dwarka and West Delhi clients get same-day meetings when they want them. Businesses searching for a digital marketing agency in Palam Vihar or nearby sectors can visit, meet the team and see work in progress — an option remote-only freelancers cannot offer.</p>
-              <p>Local knowledge also shows up in the work itself: a Gurugram agency understands NCR search behaviour — &quot;near me&quot; queries, locality-level landing pages and WhatsApp-first lead handling — because it lives in the same market. Our <Link href="/gurgaon-digital-marketing">digital marketing in Gurugram service page</Link> details how we run SEO, PPC, social, WhatsApp and email as one measurable lead system for Gurgaon and wider NCR businesses.</p>
+              <p>Most marketing work - audits, keyword research, campaign builds, reporting - is desk-based and location-agnostic. Location matters for three things: kickoff and strategy meetings, creative production days (photo/video shoots), and the simple trust that comes from being able to walk into an office. Our office at <strong>Tower A, Ansal Corporate Plaza, G-53, Carterpuri Road, Palam Vihar, Gurugram, Haryana 122017</strong> puts us within about 15–20 km of <strong>Dwarka</strong> and 45–60 minutes by road, so Dwarka and West Delhi clients get same-day meetings when they want them. Businesses searching for a digital marketing agency in Palam Vihar or nearby sectors can visit, meet the team and see work in progress - an option remote-only freelancers cannot offer.</p>
+              <p>Local knowledge also shows up in the work itself: a Gurugram agency understands NCR search behaviour - &quot;near me&quot; queries, locality-level landing pages and WhatsApp-first lead handling - because it lives in the same market. Our <Link href="/gurgaon-digital-marketing">digital marketing in Gurugram service page</Link> details how we run SEO, PPC, social, WhatsApp and email as one measurable lead system for Gurgaon and wider NCR businesses.</p>
 
               <h2>Where Delhi Agencies Genuinely Win</h2>
-              <p>Honesty cuts both ways. Delhi&apos;s largest agencies are a better fit when you need: a 30-person delivery bench across creative, media and analytics; sustained six- and seven-figure monthly ad spend managed by dedicated traders; or multi-city campaigns with on-ground production crews. If that is your stage, pay for it gladly. The mistake is paying enterprise overheads for SME-scale work — you fund their rent and bench while your account is handled by juniors. Whichever city you choose, insist on a named strategist and reporting access in your own accounts.</p>
+              <p>Honesty cuts both ways. Delhi&apos;s largest agencies are a better fit when you need: a 30-person delivery bench across creative, media and analytics; sustained six- and seven-figure monthly ad spend managed by dedicated traders; or multi-city campaigns with on-ground production crews. If that is your stage, pay for it gladly. The mistake is paying enterprise overheads for SME-scale work - you fund their rent and bench while your account is handled by juniors. Whichever city you choose, insist on a named strategist and reporting access in your own accounts.</p>
 
               <h2>The 5-Point Checklist Before You Hire Any Agency</h2>
               <ol>
                 <li><strong>Named strategist:</strong> meet the person who will plan your work, not only the salesperson who sold it.</li>
-                <li><strong>Written scope and fixed price:</strong> deliverables, timelines and fees agreed before work starts — no vague &quot;packages&quot;.</li>
+                <li><strong>Written scope and fixed price:</strong> deliverables, timelines and fees agreed before work starts - no vague &quot;packages&quot;.</li>
                 <li><strong>Verifiable reporting:</strong> read-only access to Google Search Console, GA4 and ad accounts held in your name.</li>
                 <li><strong>References in your industry:</strong> two or three clients you can actually call.</li>
                 <li><strong>Ownership on exit:</strong> who keeps the ad accounts, content, website and audiences if you leave? Get it in writing.</li>
               </ol>
-              <p>We built our engagement model around exactly these five points: a named team, a fixed written quote, client-owned accounts, and monthly reporting against agreed KPIs. You can test us against this checklist in a free consultation — <Link href="/contact">contact our Gurugram team</Link> or explore the <Link href="/service/digital-marketing">full digital marketing service portfolio</Link>.</p>
+              <p>We built our engagement model around exactly these five points: a named team, a fixed written quote, client-owned accounts, and monthly reporting against agreed KPIs. You can test us against this checklist in a free consultation - <Link href="/contact">contact our Gurugram team</Link> or explore the <Link href="/service/digital-marketing">full digital marketing service portfolio</Link>.</p>
 
               <blockquote>
                 <svg width="80" height="80" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
                   <circle cx="40" cy="40" r="40" fill="#3F66EF"/>
                   <path d="M50.5 27.5C46.2812 27.5 43 30.8594 43 35C43 39.2188 46.2812 42.5 50.5 42.5C52.375 42.5 54.0938 41.7969 55.5 40.625V42.5C55.5 46.6406 52.0625 50 48 50H46.75C46.0469 50 45.5 50.625 45.5 51.25C45.5 51.9531 46.0469 52.5 46.75 52.5H48C53.4688 52.5 58 48.0469 58 42.5V35C58 30.8594 54.6406 27.5 50.5 27.5ZM50.5 40C47.6875 40 45.5 37.8125 45.5 35C45.5 32.2656 47.6875 30 50.5 30C53.2344 30 55.5 32.2656 55.5 35C55.5 37.8125 53.2344 40 50.5 40ZM30.5 27.5C26.2812 27.5 23 30.8594 23 35C23 39.2188 26.2812 42.5 30.5 42.5C32.375 42.5 34.0938 41.7969 35.5 40.625V42.5C35.5 46.6406 32.0625 50 28 50H26.75C26.0469 50 25.5 50.625 25.5 51.25C25.5 51.9531 26.0469 52.5 26.75 52.5H28C33.4688 52.5 38 48.0469 38 42.5V35C38 30.8594 34.6406 27.5 30.5 27.5ZM30.5 40C27.6875 40 25.5 37.8125 25.5 35C25.5 32.2656 27.6875 30 30.5 30C33.2344 30 35.5 32.2656 35.5 35C35.5 37.8125 33.2344 40 30.5 40Z" fill="white"/>
                 </svg>
-                The best agency is rarely the biggest or the closest — it is the one whose scope, reporting and ownership terms you can verify before you pay. Test every agency, including us, against that standard.
+                The best agency is rarely the biggest or the closest - it is the one whose scope, reporting and ownership terms you can verify before you pay. Test every agency, including us, against that standard.
                 <strong>AT Tech Global Team</strong>
                 <small>21+ projects delivered · Palam Vihar, Gurugram</small>
               </blockquote>
@@ -267,7 +267,7 @@ const DigitalMarketingGurugramVsDelhi = () => {
               <div className="cs_author_info">
                 <h3 className="cs_fs_24 cs_semibold cs_mb_2">AT Tech Global</h3>
                 <p className="cs_author_status cs_blue_color">Digital Marketing Team, Palam Vihar · Gurugram</p>
-                <p className="cs_author_desc mb-0">Full-service web development, mobile app, and digital marketing agency with offices in Gurugram, India and Leicester, UK. 21+ projects delivered across web, eCommerce, CRM, ERP, mobile apps, SEO, PPC and social media — run from our Palam Vihar office for clients across Gurugram, Dwarka and NCR.</p>
+                <p className="cs_author_desc mb-0">Full-service web development, mobile app, and digital marketing agency with offices in Gurugram, India and Leicester, UK. 21+ projects delivered across web, eCommerce, CRM, ERP, mobile apps, SEO, PPC and social media - run from our Palam Vihar office for clients across Gurugram, Dwarka and NCR.</p>
               </div>
             </div>
           </div>

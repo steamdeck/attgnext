@@ -15,7 +15,7 @@ const AboutCTA = () => {
                             </h2>
                             <p className="cs_white_color cs_fs_18 cs_mb_30">
                                 Every great partnership begins with a conversation. Whether you're looking to boost your online visibility, 
-                                drive more conversions, or completely transform your digital strategy—we're here to make it happen. 
+                                drive more conversions, or completely transform your digital strategy-we're here to make it happen. 
                                 Join hundreds of businesses who trust AT Tech Global to turn their digital aspirations into reality.
                             </p>
                             <ul className="cs_list cs_style_2 cs_white_color cs_mp_0 cs_mb_30">

@@ -49,7 +49,7 @@ const ModernCTA = () => {
                                 Let's Write Your Success Story Together
                             </h2>
                             <p className="cs_fs_18 cs_white_color cs_mb_0 wow fadeInUp" data-wow-delay="0.2s" style={{ maxWidth: '800px', margin: '0 auto', opacity: '0.9' }}>
-                                Every great partnership begins with a conversation. Whether you're looking to boost your online visibility, drive more conversions, or completely transform your digital strategy—we're here to make it happen.
+                                Every great partnership begins with a conversation. Whether you're looking to boost your online visibility, drive more conversions, or completely transform your digital strategy-we're here to make it happen.
                             </p>
                         </div>
                     </div>

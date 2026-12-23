@@ -27,7 +27,7 @@ const faqs = [
   {
     question: 'Should I choose WordPress or custom website development?',
     answer:
-      'Choose WordPress or a CMS when you need to publish content frequently and want lower upfront cost. Choose custom development when you need unique workflows, customer portals, CRM or ERP integrations, or high-performance eCommerce — custom builds cost more but scale better.'
+      'Choose WordPress or a CMS when you need to publish content frequently and want lower upfront cost. Choose custom development when you need unique workflows, customer portals, CRM or ERP integrations, or high-performance eCommerce - custom builds cost more but scale better.'
   },
   {
     question: 'How much does website maintenance cost in Gurgaon?',
@@ -156,7 +156,7 @@ const WebsiteCostIndia2026 = () => {
             </aside>
             <div className="col-xl-8 col-lg-7">
               <article className="cs_post_details">
-                <Image src="/assets/img/website-development-cost-india-2026.jpg" alt="Website development cost in India 2026 — price guide by website type" width={832} height={448}   />
+                <Image src="/assets/img/website-development-cost-india-2026.jpg" alt="Website development cost in India 2026 - price guide by website type" width={832} height={448}   />
                 <div className="cs_post_meta_wrapper cs_mb_4">
                   <div className="cs_post_meta">
                     <span className="cs_blue_color"><i className="bi bi-calendar-check-fill"></i></span>
@@ -209,16 +209,16 @@ const WebsiteCostIndia2026 = () => {
                 <p>The classic 5–10 page site: home, about, services, portfolio, testimonials, contact. Template-based builds sit at the lower end; custom-designed builds with professional copywriting and <Link href="/service/seo">SEO setup</Link> sit at the higher end. See our <Link href="/service/web-development">web development services</Link> for what a standard business build includes.</p>
 
                 <h3>3. Corporate website with custom design (₹60,000–₹1,50,000)</h3>
-                <p>Multi-section sites for established companies: custom UI/UX, animations, careers and news modules, multi-language pages, and CMS training. Design effort is the biggest variable here — a bespoke design system can itself cost ₹30,000–₹60,000.</p>
+                <p>Multi-section sites for established companies: custom UI/UX, animations, careers and news modules, multi-language pages, and CMS training. Design effort is the biggest variable here - a bespoke design system can itself cost ₹30,000–₹60,000.</p>
 
                 <h3>4. Dynamic CMS website (₹40,000–₹1,20,000)</h3>
-                <p>WordPress or custom-CMS builds that your team can update without a developer. Ideal for blogs, news, and service businesses publishing content regularly. Pair it with <Link href="/service/digital-marketing">digital marketing</Link> so new content actually ranks — our <Link href="/blog/digital-marketing-agency-in-gurugram">Gurugram digital marketing guide</Link> explains the local playbook.</p>
+                <p>WordPress or custom-CMS builds that your team can update without a developer. Ideal for blogs, news, and service businesses publishing content regularly. Pair it with <Link href="/service/digital-marketing">digital marketing</Link> so new content actually ranks - our <Link href="/blog/digital-marketing-agency-in-gurugram">Gurugram digital marketing guide</Link> explains the local playbook.</p>
 
                 <h3>5. eCommerce website (₹60,000–₹3,00,000+)</h3>
                 <p>Starter stores (WooCommerce/Shopify, up to 50 products, one payment gateway) start near ₹60,000. Mid-size catalogs with inventory, coupons, shipping rules, and GST invoicing run ₹1,00,000–₹2,00,000. Multi-vendor marketplaces and headless builds exceed ₹3,00,000. Details: <Link href="/service/ecommerce-development">eCommerce development services</Link>.</p>
 
                 <h3>6. Custom web applications and portals (₹1,50,000–₹8,00,000+)</h3>
-                <p>Customer dashboards, booking systems, and internal tools such as <Link href="/service/crm">CRM</Link> and <Link href="/service/erp">ERP platforms</Link> or <Link href="/service/lms">LMS portals</Link>. These are priced by feature scope and integration complexity, not page count — always ask for a module-wise estimate.</p>
+                <p>Customer dashboards, booking systems, and internal tools such as <Link href="/service/crm">CRM</Link> and <Link href="/service/erp">ERP platforms</Link> or <Link href="/service/lms">LMS portals</Link>. These are priced by feature scope and integration complexity, not page count - always ask for a module-wise estimate.</p>
 
                 <h2>7 Factors That Move Your Quote Up or Down</h2>
                 <ol>
@@ -228,19 +228,19 @@ const WebsiteCostIndia2026 = () => {
                   <li><strong>Technology stack:</strong> WordPress is fastest to ship; Next.js/React and custom backends cost more but perform and scale better.</li>
                   <li><strong>Copywriting and media:</strong> professional copy, photography, and video typically add 10–20% but lift conversions the most.</li>
                   <li><strong>SEO and analytics setup:</strong> technical SEO, schema, Search Console, and speed optimization should be in the quote, not an afterthought.</li>
-                  <li><strong>Integrations:</strong> WhatsApp APIs, CRMs, ERPs, and logistics partners each add integration and testing effort — see our <Link href="/service/whatsapp-marketing">WhatsApp integration</Link> and <Link href="/service/email-marketing">email automation</Link> work.</li>
+                  <li><strong>Integrations:</strong> WhatsApp APIs, CRMs, ERPs, and logistics partners each add integration and testing effort - see our <Link href="/service/whatsapp-marketing">WhatsApp integration</Link> and <Link href="/service/email-marketing">email automation</Link> work.</li>
                 </ol>
 
                 <div className="row cs_row_gap_30 cs_gap_y_30 cs_mb_33">
                   <div className="col-md-6 wow fadeInLeft">
-                    <Image src="/assets/img/card_1.jpg" alt="Small business website design cost in India — brochure site example" width={362} height={342} className="w-100 h-100 cs_radius_15"   />
+                    <Image src="/assets/img/card_1.jpg" alt="Small business website design cost in India - brochure site example" width={362} height={342} className="w-100 h-100 cs_radius_15"   />
                   </div>
                   <div className="col-md-6 wow fadeInRight">
-                    <Image src="/assets/img/card_5.jpg" alt="eCommerce website development cost in India — online store example" width={362} height={342} className="w-100 h-100 cs_radius_15"   />
+                    <Image src="/assets/img/card_5.jpg" alt="eCommerce website development cost in India - online store example" width={362} height={342} className="w-100 h-100 cs_radius_15"   />
                   </div>
                 </div>
                 <h2>Hidden and Ongoing Costs Most Buyers Miss</h2>
-                <p>Beyond the build quote, budget for yearly recurring charges: domain renewal (₹800–₹2,000/year), business hosting (₹5,000–₹25,000/year depending on traffic), SSL (often free with good hosting, up to ₹8,000/year for EV certificates), premium plugin licenses, and an annual maintenance contract (₹2,000–₹15,000/month) covering updates, backups, uptime monitoring, and small content changes. A site without maintenance typically needs a paid rebuild within 2–3 years — the AMC is the cheaper option.</p>
+                <p>Beyond the build quote, budget for yearly recurring charges: domain renewal (₹800–₹2,000/year), business hosting (₹5,000–₹25,000/year depending on traffic), SSL (often free with good hosting, up to ₹8,000/year for EV certificates), premium plugin licenses, and an annual maintenance contract (₹2,000–₹15,000/month) covering updates, backups, uptime monitoring, and small content changes. A site without maintenance typically needs a paid rebuild within 2–3 years - the AMC is the cheaper option.</p>
 
                 <h2>Freelancer vs. Agency vs. In-House: Honest Comparison</h2>
                 <div className="table-responsive cs_mb_33">
@@ -269,7 +269,7 @@ const WebsiteCostIndia2026 = () => {
                       <tr>
                         <td><strong>Risk</strong></td>
                         <td>Availability, single point of failure</td>
-                        <td>Lower — team, process, support contracts</td>
+                        <td>Lower - team, process, support contracts</td>
                         <td>Hiring and retention cost</td>
                       </tr>
                       <tr>
@@ -284,10 +284,10 @@ const WebsiteCostIndia2026 = () => {
 
                 <div className="row cs_row_gap_30 cs_gap_y_30 cs_mb_33">
                   <div className="col-md-6 wow fadeInLeft">
-                    <Image src="/assets/img/card_4.jpg" alt="Corporate website development in India — custom design project example" width={362} height={342} className="w-100 h-100 cs_radius_15"   />
+                    <Image src="/assets/img/card_4.jpg" alt="Corporate website development in India - custom design project example" width={362} height={342} className="w-100 h-100 cs_radius_15"   />
                   </div>
                   <div className="col-md-6 wow fadeInRight">
-                    <Image src="/assets/img/card_6.jpg" alt="Website development agency in Gurgaon — business website project example" width={362} height={342} className="w-100 h-100 cs_radius_15"   />
+                    <Image src="/assets/img/card_6.jpg" alt="Website development agency in Gurgaon - business website project example" width={362} height={342} className="w-100 h-100 cs_radius_15"   />
                   </div>
                 </div>
                 <h2>How to Get an Accurate Quote (Checklist)</h2>
@@ -295,10 +295,10 @@ const WebsiteCostIndia2026 = () => {
                 <ul>
                   <li>Site type, approximate page count, and 2–3 reference websites you like.</li>
                   <li>Must-have features list (payments, login, booking, multi-language, blog).</li>
-                  <li>Who provides content — you, or the vendor (copywriting and images)?</li>
+                  <li>Who provides content - you, or the vendor (copywriting and images)?</li>
                   <li>Integrations: CRM, WhatsApp, payment gateway, shipping, accounting.</li>
                   <li>SEO, speed, and analytics requirements at launch.</li>
-                  <li>Post-launch support expectations — response time and monthly change allowance.</li>
+                  <li>Post-launch support expectations - response time and monthly change allowance.</li>
                 </ul>
                 <p>Get a module-wise written estimate, confirm what counts as a billable revision, and check post-launch support terms before paying an advance. Our <Link href="/pricing">pricing page</Link> and <Link href="/contact">contact team</Link> respond with itemized estimates on this exact format.</p>
 

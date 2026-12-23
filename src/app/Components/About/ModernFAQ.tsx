@@ -8,7 +8,7 @@ const ModernFAQ = () => {
     const faqs = [
         {
             question: "What makes AT Tech Global different from other digital marketing agencies?",
-            answer: "We combine strategic insight with creative execution, backed by cutting-edge technology and a genuine commitment to your success. Unlike agencies that treat clients as numbers, we build partnerships—investing time to understand your unique business, industry challenges, and growth aspirations. Our holistic approach, transparent communication, and proven track record make us the trusted choice for businesses seeking transformative results."
+            answer: "We combine strategic insight with creative execution, backed by cutting-edge technology and a genuine commitment to your success. Unlike agencies that treat clients as numbers, we build partnerships-investing time to understand your unique business, industry challenges, and growth aspirations. Our holistic approach, transparent communication, and proven track record make us the trusted choice for businesses seeking transformative results."
         },
         {
             question: "How quickly can I expect to see measurable results?",
@@ -28,7 +28,7 @@ const ModernFAQ = () => {
         },
         {
             question: "How do you measure and report success?",
-            answer: "We provide comprehensive, real-time reporting through our client dashboard, tracking key performance indicators like traffic, leads, conversions, and ROI. Our reports include actionable insights and recommendations, not just data dumps. We believe in complete transparency—you'll always know exactly how your campaigns are performing and why."
+            answer: "We provide comprehensive, real-time reporting through our client dashboard, tracking key performance indicators like traffic, leads, conversions, and ROI. Our reports include actionable insights and recommendations, not just data dumps. We believe in complete transparency-you'll always know exactly how your campaigns are performing and why."
         }
     ];
 

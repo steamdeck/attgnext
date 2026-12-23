@@ -65,7 +65,7 @@ const ModernMissionVision = () => {
                             </p>
                             <h2 className="cs_fs_48 cs_mb_20">Mission, Vision & Values</h2>
                             <p className="cs_fs_16 cs_mb_30">
-                                At AT Tech Global, we're more than just a digital marketing agency—we're your strategic partner in growth. Our mission is to empower businesses worldwide with innovative digital solutions that drive measurable success.
+                                At AT Tech Global, we're more than just a digital marketing agency-we're your strategic partner in growth. Our mission is to empower businesses worldwide with innovative digital solutions that drive measurable success.
                             </p>
                         </div>
                         

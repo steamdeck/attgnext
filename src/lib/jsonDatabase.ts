@@ -89,7 +89,7 @@ export async function getAllMetadata(
         try {
           const content = await fs.readFile(filePath, 'utf8')
           const parsed = JSON.parse(content)
-          // Skip legacy aggregate files (arrays) — per-route records are dicts.
+          // Skip legacy aggregate files (arrays) - per-route records are dicts.
           if (Array.isArray(parsed)) {
             console.warn(`Skipping aggregate metadata file: ${file}`)
             continue

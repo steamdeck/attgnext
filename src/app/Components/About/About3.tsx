@@ -8,7 +8,7 @@ const About3 = () => {
         {
             icon: 'bi-rocket-takeoff',
             title: 'Strategic Thinking',
-            description: 'We don\'t just execute tactics—we craft comprehensive strategies. Every campaign is built on thorough market analysis, competitor research, and a deep understanding of your business objectives and target audience behavior.',
+            description: 'We don\'t just execute tactics-we craft comprehensive strategies. Every campaign is built on thorough market analysis, competitor research, and a deep understanding of your business objectives and target audience behavior.',
             color: '#007bff',
             gradient: 'linear-gradient(135deg, #007bff 0%, #0056b3 100%)'
         },
@@ -29,14 +29,14 @@ const About3 = () => {
         {
             icon: 'bi-broadcast',
             title: 'Multi-Channel Expertise',
-            description: 'From search engines to social platforms, email to mobile apps—we master every digital channel. Our integrated approach ensures your brand message is consistent, impactful, and reaches customers wherever they are.',
+            description: 'From search engines to social platforms, email to mobile apps-we master every digital channel. Our integrated approach ensures your brand message is consistent, impactful, and reaches customers wherever they are.',
             color: '#dc3545',
             gradient: 'linear-gradient(135deg, #dc3545 0%, #c82333 100%)'
         },
         {
             icon: 'bi-person-hearts',
             title: 'Personalized Partnership',
-            description: 'You\'re not just a client—you\'re our partner. We invest time to understand your business inside out, providing tailored solutions, dedicated account management, and strategic guidance that aligns with your vision.',
+            description: 'You\'re not just a client-you\'re our partner. We invest time to understand your business inside out, providing tailored solutions, dedicated account management, and strategic guidance that aligns with your vision.',
             color: '#6f42c1',
             gradient: 'linear-gradient(135deg, #6f42c1 0%, #5a32a3 100%)'
         },

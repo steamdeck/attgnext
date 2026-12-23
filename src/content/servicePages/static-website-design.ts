@@ -45,7 +45,7 @@ const content: ServicePageContent = {
     eyebrow: 'What You Get',
     heading: 'Everything Included in Our Static Website Builds',
     intro:
-      'Each static website is designed, written and engineered as a complete package — not a template with your logo dropped in.',
+      'Each static website is designed, written and engineered as a complete package - not a template with your logo dropped in.',
     items: [
       {
         icon: 'ux-ui.svg',

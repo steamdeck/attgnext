@@ -8,11 +8,11 @@ import SchemaOrg from '../Common/SchemaOrg';
 const Faq1 = () => {
 
     const faqContent = [
-        {title:'What services does AT Tech Global offer?', content:'We offer web development, mobile app development, eCommerce builds, CRM/ERP/LMS software, SEO, PPC, social media marketing, email & WhatsApp marketing, and AI automation — with offices in Gurugram, India and Leicester, UK. 21+ projects delivered.'},
+        {title:'What services does AT Tech Global offer?', content:'We offer web development, mobile app development, eCommerce builds, CRM/ERP/LMS software, SEO, PPC, social media marketing, email & WhatsApp marketing, and AI automation - with offices in Gurugram, India and Leicester, UK. 21+ projects delivered.'},
         {title:'How much does a website cost in India in 2026?', content:'A business website typically costs Rs 25,000-80,000, eCommerce Rs 60,000-3,00,000+, and custom web applications Rs 1,50,000-8,00,000+. See our 2026 pricing guide on the blog for a full Gurgaon price breakdown.'},
-        {title:'Should I choose a custom website or WordPress?', content:'WordPress is cheaper upfront (Rs 30,000-60,000) and great for blogs and brochure sites. Custom development (Rs 60,000-3,00,000+) wins for performance, security and scale — and is usually cheaper over 3 years. Read our Custom vs WordPress 2026 comparison for the full TCO math.'},
+        {title:'Should I choose a custom website or WordPress?', content:'WordPress is cheaper upfront (Rs 30,000-60,000) and great for blogs and brochure sites. Custom development (Rs 60,000-3,00,000+) wins for performance, security and scale - and is usually cheaper over 3 years. Read our Custom vs WordPress 2026 comparison for the full TCO math.'},
         {title:'How long does a typical project take?', content:'Business websites take 2-4 weeks, eCommerce stores 4-8 weeks, and custom CRM/ERP or mobile apps 8-16+ weeks depending on scope. You get a fixed timeline with milestones before we start.'},
-        {title:'Do you provide SEO and marketing after launch?', content:'Yes. Every build can include technical SEO setup, and our retainers cover ongoing SEO, PPC, social media and content — so your new site actually gets traffic and leads.'},
+        {title:'Do you provide SEO and marketing after launch?', content:'Yes. Every build can include technical SEO setup, and our retainers cover ongoing SEO, PPC, social media and content - so your new site actually gets traffic and leads.'},
         {title:'Do you work with clients outside India?', content:'Yes. We serve clients across India, the UK (Leicester office), and worldwide, with overlapping work hours, weekly demos, and fixed written quotes in INR or GBP.'},
       ]; 
 

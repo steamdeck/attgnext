@@ -20,7 +20,7 @@ const content: ServicePageContent = {
     eyebrow: 'Informative Website Design',
     heading: 'Websites Built to Publish, Not to Sell',
     paragraphs: [
-      'Some websites exist to sell, and some exist to inform. A school publishing circulars, a hospital listing departments and visiting hours, an NGO reporting its programmes, a trust sharing governance documents, a club posting fixtures — each is judged by how quickly a worried parent, patient or member finds one specific answer. Structure matters far more here than visual novelty.',
+      'Some websites exist to sell, and some exist to inform. A school publishing circulars, a hospital listing departments and visiting hours, an NGO reporting its programmes, a trust sharing governance documents, a club posting fixtures - each is judged by how quickly a worried parent, patient or member finds one specific answer. Structure matters far more here than visual novelty.',
       'We design informational websites for exactly that job: large content sets arranged so people find things without training, notices and documents published in accessible formats rather than scattered as PDF links, events and calendars that stay current, and a CMS simple enough that office staff maintain it between other duties. Pages stay lightweight, because many visitors arrive on modest connections and older devices.',
     ],
   },
@@ -115,7 +115,7 @@ const content: ServicePageContent = {
       {
         question: 'Can our staff update the website without technical training?',
         answer:
-          'That is the design goal. We build around structured fields rather than a blank page, so a notice needs a title, a date, a category and a body of text — nothing else. Editors can publish without touching layout, and role permissions stop accidental changes to menus, templates or the homepage. Training is included and recorded for future staff.',
+          'That is the design goal. We build around structured fields rather than a blank page, so a notice needs a title, a date, a category and a body of text - nothing else. Editors can publish without touching layout, and role permissions stop accidental changes to menus, templates or the homepage. Training is included and recorded for future staff.',
       },
       {
         question: 'How do you organise a website with hundreds of pages?',

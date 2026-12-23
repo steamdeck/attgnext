@@ -17,7 +17,7 @@ const MissionVisionValues = () => {
         {
             title: "Our Values",
             icon: "bi-heart-fill", 
-            content: "Integrity guides our every action. Innovation fuels our creativity. Excellence defines our deliverables. Collaboration strengthens our partnerships. Transparency builds trust. Accountability ensures results. These core values aren't just words—they're the foundation of how we work, how we serve, and how we grow together with our clients.",
+            content: "Integrity guides our every action. Innovation fuels our creativity. Excellence defines our deliverables. Collaboration strengthens our partnerships. Transparency builds trust. Accountability ensures results. These core values aren't just words-they're the foundation of how we work, how we serve, and how we grow together with our clients.",
             color: "#ffc107"
         }
     ];

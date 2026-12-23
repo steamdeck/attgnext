@@ -1,4 +1,4 @@
-# Pricing — AT Tech Global
+# Pricing - AT Tech Global
 
 > Indicative 2026 ranges for Gurgaon/India; fixed written quote before every project. Last reviewed: November 2026.
 

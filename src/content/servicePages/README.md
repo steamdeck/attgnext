@@ -6,7 +6,7 @@ so **the content module is the only file you write**.
 
 ## File shape
 
-Exactly this structure — copy the shape from `static-website-design.ts`:
+Exactly this structure - copy the shape from `static-website-design.ts`:
 
 ```ts
 import type { ServicePageContent } from '@/app/Components/Services/servicePageTypes'
@@ -44,7 +44,7 @@ Rules:
 | Field | Requirement |
 | --- | --- |
 | `seo.metaTitle` | 50-60 characters, includes the primary keyword and `AT Tech Global` where it fits |
-| `seo.metaDescription` | **140-160 characters** — this is validated |
+| `seo.metaDescription` | **140-160 characters** - this is validated |
 | `seo.keywords` | 5-8 comma separated terms |
 | `intro.paragraphs` | exactly 2 paragraphs, 350-600 characters each |
 | `highlights` | exactly 3 icon items, `text` 90-160 characters |

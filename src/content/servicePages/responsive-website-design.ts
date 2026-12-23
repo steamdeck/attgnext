@@ -21,7 +21,7 @@ const content: ServicePageContent = {
     heading: 'One Codebase That Reflows on Every Screen',
     paragraphs: [
       'A responsive website is not a desktop layout squeezed onto a phone. It is a single codebase that reshapes itself as the viewport changes: grids collapse into columns, images swap to smaller crops, navigation folds into a menu, and type scales with the screen. That behaviour is a construction problem, and it is solved in the CSS long before anyone opens a device.',
-      'Our responsive website design service covers the whole technique stack — fluid grids, flexible media, a deliberate breakpoint strategy, responsive typography and a genuine device test matrix. We also treat zoom and reflow as first-class requirements, because a layout that falls apart at 200 percent zoom fails accessibility guidance and loses a meaningful share of your audience.',
+      'Our responsive website design service covers the whole technique stack - fluid grids, flexible media, a deliberate breakpoint strategy, responsive typography and a genuine device test matrix. We also treat zoom and reflow as first-class requirements, because a layout that falls apart at 200 percent zoom fails accessibility guidance and loses a meaningful share of your audience.',
     ],
   },
   highlights: [

@@ -20,7 +20,7 @@ const content: ServicePageContent = {
     eyebrow: 'Portfolio Website Design',
     heading: 'Work That Loads Fast and Converts Visitors',
     paragraphs: [
-      'A portfolio has one job: convince a stranger, within about a minute, that your work is worth paying for. That means images must load quickly and look correct, projects need context rather than a bare grid of thumbnails, and the route to an enquiry has to be obvious. Designers, photographers, architects, illustrators and consultants all hit the same wall — strong work buried in a slow, awkward site.',
+      'A portfolio has one job: convince a stranger, within about a minute, that your work is worth paying for. That means images must load quickly and look correct, projects need context rather than a bare grid of thumbnails, and the route to an enquiry has to be obvious. Designers, photographers, architects, illustrators and consultants all hit the same wall - strong work buried in a slow, awkward site.',
       'We build portfolio websites that carry heavy visual material without collapsing under it. Galleries lazy-load and reserve space so nothing jumps, project pages follow a repeatable case study template you can fill in yourself, and the copy is written to be found by your name and by your craft. You keep control of the content through a simple editor, which is what stops a portfolio going stale.',
     ],
   },
