@@ -93,7 +93,7 @@
   var luxData=null;
   function loadLux(cb){
     if(luxData) return cb(luxData);
-    fetch("assets/js/data.json").then(function(r){return r.json()}).then(function(d){luxData=d;cb(d)}).catch(function(){cb(null)});
+    fetch("/demo/ashwood/assets/js/data.json").then(function(r){return r.json()}).then(function(d){luxData=d;cb(d)}).catch(function(){cb(null)});
   }
   $$("[data-lux-tabs]").forEach(function(group){
     var btns=$$("button",group), grid=$("[data-lux-grid]");
