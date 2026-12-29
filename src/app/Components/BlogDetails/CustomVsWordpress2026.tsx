@@ -56,7 +56,7 @@ const CustomVsWordpress2026 = () => {
       headline: 'Custom Website vs WordPress in India (2026): Cost, SEO & Which to Choose',
       description:
         'Custom website vs WordPress: upfront cost, 3-year ownership math, SEO, speed, security and scalability compared - plus when each wins and how to decide.',
-      image: 'https://www.attechglobal.com/assets/img/blog-pexels/wordpress-desk.jpg',
+      image: 'https://www.attechglobal.com/assets/img/og/og-custom-vs-wordpress.jpg',
       author: { '@type': 'Organization', name: 'AT Tech Global', url: 'https://www.attechglobal.com' },
       publisher: {
         '@type': 'Organization',

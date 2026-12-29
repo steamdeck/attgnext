@@ -21,7 +21,7 @@ export async function generateMetadata(): Promise<Metadata> {
       title: 'What Stack Do Movie Sites Really Run? (Verified Check)',
       type: 'article',
       locale: 'en_US',
-      images: ['https://www.attechglobal.com/assets/img/casestudy_2.jpg'],
+      images: ['https://www.attechglobal.com/assets/img/og/og-movie-stack-check.jpg'],
     },
     alternates: {
       canonical: '/blog/movie-review-sites-nextjs-stack-check',

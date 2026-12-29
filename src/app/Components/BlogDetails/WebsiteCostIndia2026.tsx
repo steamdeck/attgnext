@@ -52,7 +52,7 @@ const WebsiteCostIndia2026 = () => {
       headline: 'Website Development Cost in India (2026): Gurgaon Price Guide by Project Type',
       description:
         'How much does a website cost in India in 2026? Business websites ₹25,000–₹80,000, eCommerce ₹60,000–₹3,00,000+. Full cost breakdown by type, cost drivers, and hidden charges.',
-      image: 'https://www.attechglobal.com/assets/img/blog-pexels/dev-laptop.jpg',
+      image: 'https://www.attechglobal.com/assets/img/og/og-website-cost-india.jpg',
       author: { '@type': 'Organization', name: 'AT Tech Global', url: 'https://www.attechglobal.com' },
       publisher: {
         '@type': 'Organization',

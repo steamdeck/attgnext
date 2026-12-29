@@ -23,7 +23,7 @@ export async function generateMetadata(): Promise<Metadata> {
         'WordPress from ₹25,000 · Custom from ₹60,000 · 3-year ownership math, SEO, speed & security compared with an honest decision framework.',
       type: 'article',
       locale: 'en_US',
-      images: ['https://www.attechglobal.com/assets/img/custom-website-vs-wordpress-cost-2026.jpg'],
+      images: ['https://www.attechglobal.com/assets/img/og/og-custom-vs-wordpress.jpg'],
     },
     alternates: {
       canonical: '/blog/custom-website-vs-wordpress',

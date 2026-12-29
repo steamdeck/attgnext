@@ -23,7 +23,7 @@ export async function generateMetadata(): Promise<Metadata> {
         'Business sites ₹25,000–₹80,000 · eCommerce ₹60,000–₹3,00,000+ · Web apps from ₹1,50,000. Cost drivers, hidden charges & quote checklist.',
       type: 'article',
       locale: 'en_US',
-      images: ['https://www.attechglobal.com/assets/img/website-development-cost-india-2026.jpg'],
+      images: ['https://www.attechglobal.com/assets/img/og/og-website-cost-india.jpg'],
     },
     alternates: {
       canonical: '/blog/website-development-cost-india-2026',

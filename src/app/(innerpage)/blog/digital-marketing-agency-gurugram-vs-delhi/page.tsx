@@ -23,7 +23,7 @@ export async function generateMetadata(): Promise<Metadata> {
       title: 'Digital Marketing Agency in Gurugram vs Delhi: Honest 2026 Comparison',
       type: 'article',
       locale: 'en_US',
-      images: ['https://www.attechglobal.com/assets/img/post_10.jpg'],
+      images: ['https://www.attechglobal.com/assets/img/og/og-gurugram-vs-delhi.jpg'],
     },
     alternates: {
       canonical: ROUTE,

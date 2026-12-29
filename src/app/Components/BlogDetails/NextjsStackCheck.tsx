@@ -56,7 +56,7 @@ const NextjsStackCheck = () => {
       headline: 'What Stack Do Movie Sites Really Run? We Checked IMDb, Rotten Tomatoes & Co. for Next.js',
       description:
         'We fetched the homepages of IMDb, Rotten Tomatoes, Letterboxd, Metacritic, TMDB, JustWatch, Tudum, Plex and more to check which actually run on Next.js. Verified findings table, why giants skip frameworks, and where Next.js really wins.',
-      image: 'https://www.attechglobal.com/assets/img/blog-pexels/cinema-audience.jpg',
+      image: 'https://www.attechglobal.com/assets/img/og/og-movie-stack-check.jpg',
       author: { '@type': 'Organization', name: 'AT Tech Global', url: 'https://www.attechglobal.com' },
       publisher: {
         '@type': 'Organization',

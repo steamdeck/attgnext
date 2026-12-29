@@ -54,7 +54,7 @@ const DigitalMarketingGurugramVsDelhi = () => {
     headline: 'Digital Marketing Agency in Gurugram vs Delhi: Honest 2026 Comparison',
     description:
       'A digital marketing agency in Gurugram (Palam Vihar) compared honestly with Delhi agencies on cost, seniority, local access and who should choose what - with published retainer ranges and a hiring checklist.',
-    image: 'https://www.attechglobal.com/assets/img/blog-pexels/comparison-hero.jpg',
+    image: 'https://www.attechglobal.com/assets/img/og/og-gurugram-vs-delhi.jpg',
     author: { '@type': 'Organization', name: 'AT Tech Global', url: 'https://www.attechglobal.com' },
     publisher: {
       '@type': 'Organization',
