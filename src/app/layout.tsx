@@ -40,13 +40,13 @@ export const metadata = {
     siteName: 'AT Tech Global',
     title: 'AT Tech Global | Web & App Development | Digital Marketing – India & UK',
     description: 'Full-service tech agency with offices in Gurugram & Leicester. Web development, mobile apps, SEO, PPC, CRM, ERP, eCommerce – 21+ projects delivered.',
-    images: [{ url: '/assets/img/og/og-default.jpg', width: 1200, height: 630, alt: 'AT Tech Global – Web Development & Digital Marketing Agency' }],
+    images: [{ url: '/assets/img/og/og-default-new.jpg', width: 1200, height: 630, alt: 'AT Tech Global – Web Development & Digital Marketing Agency' }],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'AT Tech Global | Web & App Development | Digital Marketing – India & UK',
     description: 'Full-service tech agency. Web dev, mobile apps, SEO, PPC, CRM, ERP – Gurugram & Leicester. 21+ projects delivered.',
-    images: ['/assets/img/og/og-default.jpg'],
+    images: ['/assets/img/og/og-default-new.jpg'],
     creator: '@attechglobal',
   },
   alternates: {
